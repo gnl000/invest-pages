@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weekly Report — 2026-W51</title>
+<title>Weekly Report — 2026-W52</title>
 <style>
   :root {
     --surface-1: #fcfcfb;
@@ -258,8 +258,8 @@
 </nav>
 
 <header class="report-header">
-  <h1>Events &amp; News · Weekly Report — 2026-W51</h1>
-  <div class="meta">2026-12-07~2026-12-18 · America/New_York 월요일 09:00 앵커 · 생성 </div>
+  <h1>Events &amp; News · Weekly Report — 2026-W52</h1>
+  <div class="meta">2026-12-14~2026-12-25 · America/New_York 월요일 09:00 앵커 · 생성 </div>
 </header>
 
 
@@ -268,15 +268,15 @@
   <h2>한눈에 보기</h2>
   <ul>
   
-    <li>전주(12/7~12/11) 美 증시 급락: S&P500 7,066.17(-3.16%), 나스닥 23,587.96(-2.48%), 다우 48,993.88(-3.48%)(12/11 종가, yfinance). 12/10 하루에 S&P500 -2.91%로 11개 섹터가 모두 내렸다.</li>
+    <li>美 증시 V자 반등: S&P500 7,349.16(+5.22%), 나스닥 25,017.28(+7.33%), 다우 49,799.83(+2.68%)(12/21 종가, 12/14 종가 대비, yfinance). 반도체 그룹 +12.60%, VIX 17.71(fetch_market.py).</li>
   
-    <li>AI 투자 의심 2주째: Nscale의 Anthropic용 데이터센터 공사 지연 보도(2차)에 엔비디아 12/10 $125.57(-5.46%). 엔비디아는 10-Q를 연장 마감일(12/9)에 냈지만 '중대한 내부통제 취약점'을 공시했다. 브로드컴은 AI 매출 전망을 $125B로 올렸고, 어도비는 가이던스 실망.</li>
+    <li>AI 의심 → 안도: 12/15 엔비디아 $119.22로 2025년 5월 이후 최저, 나스닥 조정 진입. 그러나 Anthropic의 엔비디아 칩 구매용 약 170억 달러 차입 협의 보도(2차)에 12/17 엔비디아 +11.75%·SOX +8.65%. 마이크론은 사상 최대 실적에도 주가 하락.</li>
   
-    <li>연준 12/9 만장일치 25bp 인상 → 4.00~4.25%(연준 1차). 점도표 중앙값 2027년말 4.6%로 추가 인상 약 2회. 11월 CPI 전년 3.7%, 근원 2.9%(BLS 1차).</li>
+    <li>물가·고용: 11월 PPI 전년 5.7%로 둔화했지만 근원은 예상 상회(BLS·2차). 신규 실업수당 청구 18.1만 건으로 1969년 이후 최저(사이버공격 과소집계 가능성). 일본은행 1.5%로 인상.</li>
   
-    <li>신용 스프레드 확대: HY OAS 376bp(+28bp)·IG 97bp(+4bp)(FRED). 유가는 이스라엘 아이젠코트 총리 취임에 따른 긴장 완화 기대로 WTI $77.89(-4.54%)·Brent $85.52 — 그러나 호르무즈 선박 피격(12/6~7)은 계속됐다(선언≠해소).</li>
+    <li>유가 재상승: 이란 혁명수비대(IRGC) 유조선 피격 주장·'새 통제 단계' 선언에 WTI $84.58·Brent $91.48(12/22, 전주 대비 +$6.69·+$5.96). 신용은 안정 — HY OAS 365bp(-11bp)·IG 97bp(FRED).</li>
   
-    <li>셧다운 회피: 상원 12/11 임시예산 82-14 통과, 2027-03-19까지 연장(2차). 금주: 12/15(화) 11월 PPI, 12/16(수) 소매판매, 12/17(목) 마이크론·나이키 실적, 12/18(금) 트리플 위칭(확인필요).</li>
+    <li>금주: 12/23(수) 11월 PCE 물가(BEA 1차 확인)·GDP 3차·내구재(확인필요), 12/24(목) 실업수당 청구·오후 1시 조기 폐장, 12/25(금) 휴장. 러-우크라이나 명절 휴전(12/24~26 등)은 선언 단계.</li>
   
   </ul>
 </section>
@@ -286,7 +286,7 @@
   <div class="section-body">
 
     <div class="chart-card">
-      <div class="chart-title">지수 · 섹터 ETF 주간변화 (W50 vs W49)</div>
+      <div class="chart-title">지수 · 섹터 ETF 주간변화 (W51 vs W50)</div>
       <p class="chart-desc">직전 거래주 마감 기준, 그 전주 마감 대비 등락률(%). 지수 3종 + 섹터 그룹별 대표 ETF 바스켓.</p>
       <canvas id="chart_etf_bar" height="160"></canvas>
     </div>
@@ -327,27 +327,27 @@
         <thead><tr><th>섹터</th><th>현재 4분면</th><th>해석</th></tr></thead>
         <tbody>
         
-          <tr><td>Consumer Defensive</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
+          <tr><td>Consumer Defensive</td><td>후행(Lagging)</td><td class="stale-note">상대강도·모멘텀 모두 열위 — 시장 대비 부진한 섹터</td></tr>
         
-          <tr><td>Cyclical Industrials (A&D + Chemicals)</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
+          <tr><td>Cyclical Industrials (A&D + Chemicals)</td><td>개선(Improving)</td><td class="stale-note">상대강도는 열위지만 모멘텀 회복 중 — 반등 후보</td></tr>
         
-          <tr><td>Asset-Heavy Cyclical (Energy/Materials/Airlines/Steel)</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
+          <tr><td>Asset-Heavy Cyclical (Energy/Materials/Airlines/Steel)</td><td>개선(Improving)</td><td class="stale-note">상대강도는 열위지만 모멘텀 회복 중 — 반등 후보</td></tr>
         
-          <tr><td>Capital-Intensive Regulated (Utilities/Telecom/Midstream)</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
+          <tr><td>Capital-Intensive Regulated (Utilities/Telecom/Midstream)</td><td>선도(Leading)</td><td class="stale-note">벤치마크 대비 상대강도·모멘텀 모두 우위 — 시장을 이끄는 주도 섹터</td></tr>
         
-          <tr><td>Financial</td><td>후행(Lagging)</td><td class="stale-note">상대강도·모멘텀 모두 열위 — 시장 대비 부진한 섹터</td></tr>
+          <tr><td>Financial</td><td>개선(Improving)</td><td class="stale-note">상대강도는 열위지만 모멘텀 회복 중 — 반등 후보</td></tr>
         
           <tr><td>Growth/Intangible (SaaS/Internet/IT Svcs)</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
         
-          <tr><td>REIT</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
+          <tr><td>REIT</td><td>후행(Lagging)</td><td class="stale-note">상대강도·모멘텀 모두 열위 — 시장 대비 부진한 섹터</td></tr>
         
-          <tr><td>Semiconductors</td><td>개선(Improving)</td><td class="stale-note">상대강도는 열위지만 모멘텀 회복 중 — 반등 후보</td></tr>
+          <tr><td>Semiconductors</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
         
           <tr><td>Auto Manufacturers</td><td>선도(Leading)</td><td class="stale-note">벤치마크 대비 상대강도·모멘텀 모두 우위 — 시장을 이끄는 주도 섹터</td></tr>
         
-          <tr><td>Large Pharma</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
+          <tr><td>Large Pharma</td><td>개선(Improving)</td><td class="stale-note">상대강도는 열위지만 모멘텀 회복 중 — 반등 후보</td></tr>
         
-          <tr><td>Biotech</td><td>둔화(Weakening)</td><td class="stale-note">상대강도는 아직 우위지만 모멘텀이 꺾임 — 주도권 약화 조짐</td></tr>
+          <tr><td>Biotech</td><td>후행(Lagging)</td><td class="stale-note">상대강도·모멘텀 모두 열위 — 시장 대비 부진한 섹터</td></tr>
         
         </tbody>
       </table>
@@ -416,7 +416,7 @@
       <p class="chart-desc">금리 선물시장(CME FedWatch)에 반영된, 다음 FOMC(연방공개시장위원회) 금리 결정 시나리오별 시장 내재 확률.</p>
       
       <canvas id="chart_fed_path" height="120"></canvas>
-      <p class="stale-note">기준금리 4.00~4.25%(12/9 인상, 연준 1차, 9월 이후 두 번째 인상). 성명은 '인플레이션이 여전히 높다'고 명시했다. 점도표(SEP·경제전망요약) 중앙값은 2026년말 4.1%, 2027년말 4.6%로 2027년 25bp 기준 약 2회 추가 인상 경로다. 11월 CPI는 휘발유 하락으로 전월 -0.1%였지만 근원 전년 2.9%로 인상 논리를 바꾸지 못했다는 평가다(2차). 다음 FOMC는 1월 말이며, 불러드 전 총재는 1월 추가 인상을 '박빙'으로 봤다(2차). 1차 확률 미확인이라 확률 차트는 생략한다.</p>
+      <p class="stale-note">기준금리 4.00~4.25%(12/9 인상, 연준 1차). 점도표 중앙값 2027년말 4.6%(추가 인상 약 2회)는 2차 보도 기준이라 확인필요. 이번 주에는 근원 PPI 예상 상회와 윌리엄스 뉴욕 연은 총재의 '금리 더 올려야' 발언(2차)으로 1월 추가 인상 가능성이 거론됐다. 12/23 11월 PCE 물가가 다음 시험대이며(Goldman 근원 PCE 전년 3.29% 추정, 2차), 다음 FOMC는 2027-01-26~27(2차). 1차 확률 미확인이라 확률 차트는 생략한다.</p>
       
     </div>
 
@@ -434,58 +434,72 @@
       
       <div class="watch-item">
         <span class="badge-status badge-dormant">기보도</span>
-        <strong>FOMC 만장일치(12-0) 25bp 인상 — 기준금리 4.00~4.25%</strong> <span class="stale-note">(Federal Reserve issues FOMC statement (Dec 9, 2026): raise target range 1/4 pt to 4 to 4-1/4 percent)</span>
-        <p>연준은 12/9 FOMC(Federal Open Market Committee·연방공개시장위원회)에서 12-0 만장일치로 연방기금금리 목표범위를 4.00~4.25%로 25bp(0.25%p) 인상했고 12/10부터 적용됐다. 지급준비금 이자율(IORB) 4.15%, 상시 레포 4.25%, 역레포 4.0%. 성명은 '인플레이션이 여전히 높다'고 명시. 점도표(SEP) 중앙값은 2026년말 4.1%, 2027년말 4.6%, 2029년말 3.6%로, 2027년 추가 인상 약 2회(25bp 기준)에 해당하는 경로다. 파월 후임 워시 의장 기자회견에서 25bp 대신 50bp를 택하지 않은 이유가 질의되었고 월러 이사 등이 더 큰 인상 필요성을 언급한 것으로 기록됨(회견 녹취는 PRELIMINARY). 12월 FOMC 의사록은 12/30 공개 예정.</p>
-        <div class="explain-box">연준이 기준금리를 올리면 대출·회사채·주택담보 금리가 따라 오르고 성장주·부채 부담이 큰 업종에 부담이 된다. 점도표는 위원들이 예상하는 향후 금리 경로를 점으로 찍은 표로, 시장의 금리 기대를 좌우한다.</div>
+        <strong>11월 PPI 헤드라인 둔화, 근원은 예상 상회 — 윌리엄스 '금리 더 올려야'</strong> <span class="stale-note">(November PPI final demand -0.1% m/m, 5.7% y/y; core above expectations)</span>
+        <p>BLS(노동통계국)가 12/15 발표한 11월 최종수요 PPI(Producer Price Index·생산자물가지수)는 전월비 -0.1%, 전년비 5.7%였다. 10월 6.3%(6.5%에서 하향 수정)보다 낮고 예상 5.9%도 밑돌았다(BLS 요약 1차, 2차 교차). 에너지 -6.8%, 휘발유 -15.6%가 하락을 이끌었다. 반면 식품·에너지·무역서비스를 뺀 근원 PPI는 전월비 +0.4%, 전년비 4.9%로 예상보다 높았다(2차). 같은 날 뉴욕 연은 윌리엄스 총재는 인플레이션을 잡으려면 금리를 계속 올려야 한다고 말했다(Bloomberg 인용, 2차).</p>
+        <div class="explain-box">PPI는 기업이 받는 판매가격 변화로, 몇 달 뒤 소비자물가로 옮겨갈 수 있는 비용 압력을 보여준다. 휘발유 하락으로 헤드라인은 내렸지만 근원·서비스가 오른 것은 연준이 추가 인상을 고민하게 만드는 요인이다.</div>
         
         <ul class="glossary">
-          <li><span class="term">FOMC</span>: Federal Open Market Committee, 연방공개시장위원회. 연 8회 열려 기준금리를 정하는 연준 의사결정기구</li><li><span class="term">bp(베이시스포인트)</span>: 0.01%p. 25bp = 0.25%p</li><li><span class="term">점도표(SEP)</span>: Summary of Economic Projections. 위원 각자의 금리·성장·물가 전망을 취합한 표</li><li><span class="term">IORB</span>: Interest on Reserve Balances, 지급준비금 이자율</li>
+          <li><span class="term">PPI</span>: Producer Price Index, 생산자물가지수</li><li><span class="term">근원 PPI</span>: 식품·에너지·무역서비스를 뺀 생산자물가</li>
         </ul>
         
-        <div><span class="ops-note">Daily 기보도(12/9) 1차 재검증 완료</span></div>
-        <span class="stale-note">출처: federalreserve.gov</span>
+        <div><span class="ops-note">근원 PPI 수치는 2차 교차 채택 — BLS 원문 확인필요.</span></div>
+        <span class="stale-note">출처: BLS PPI 뉴스릴리스 요약(1차), FXStreet·First Trust(2차), Daily 12/16 기보도</span>
       </div>
       
       <div class="watch-item">
         <span class="badge-status badge-dormant">기보도</span>
-        <strong>11월 CPI 전월 -0.1%, 전년 3.7%, 근원 전년 2.9% (휘발유 -8.6%)</strong> <span class="stale-note">(Consumer Price Index – November 2026 (BLS, released Dec 10))</span>
-        <p>BLS 1차 확인: 11월 CPI(Consumer Price Index·소비자물가지수) 계절조정 전월비 -0.1%(9월 +0.6%, 10월 +0.4% 이후), 전년비 3.7%. 근원(식품·에너지 제외) 전월 +0.2%, 전년 2.9%. 휘발유 -8.6%가 하락의 최대 요인이며 에너지는 전년비 +13.9%, 식품 전월 +0.5%/전년 +3.4%. 근원 둔화에도 헤드라인 3.7%로 연준 목표(2%) 대비 높은 수준.</p>
-        <div class="explain-box">CPI는 소비자가 사는 상품·서비스 가격 변화를 보여주는 대표 물가지표다. 근원 CPI는 변동이 큰 식품·에너지를 뺀 것으로 기조적 물가 압력을 가늠하는 데 쓰여 연준 금리 판단의 핵심 입력이 된다.</div>
+        <strong>11월 소매판매 — 7,487억 달러, 전월비 보합(0.0%), 전년비 +6.2%</strong> <span class="stale-note">(Advance retail and food services sales, Nov 2026: $748.7B, virtually unchanged m/m, +6.2% y/y)</span>
+        <p>Census Bureau(인구조사국)는 12/16 11월 소매판매(속보치)가 7,487억 달러로 전월과 사실상 동일(±0.4%)하고 전년 동월비 +6.2%라고 발표. 10월은 +0.3%로 상향 수정(기존 +0.2%). TheStreet은 휘발유 가격 하락이 헤드라인을 눌렀다고 해석(근원 control group +0.73%, 단일 출처). 12월분은 2027-01-15 발표 예정.</p>
+        <div class="explain-box">소매판매는 소비자 지출의 속보 지표로 미국 GDP의 약 70%를 차지하는 소비 흐름을 보여준다. 휘발유 제외 지표가 강하면 소비 기반이 견조하다는 신호로 읽힌다.</div>
         
         <ul class="glossary">
-          <li><span class="term">CPI</span>: Consumer Price Index, 소비자물가지수(BLS 발표)</li><li><span class="term">근원 CPI</span>: 식품·에너지를 제외한 CPI. 기조적 인플레이션 측정</li><li><span class="term">계절조정</span>: 계절적 요인을 제거해 월별 비교가 가능하게 한 값</li>
+          <li><span class="term">control group</span>: 자동차·휘발유·건축자재·외식 제외 소매판매. GDP 소비 산출에 쓰이는 핵심 항목</li><li><span class="term">속보치(advance)</span>: 첫 추정치. 이후 수정될 수 있음</li>
         </ul>
         
-        <div><span class="ops-note">Daily 기보도(12/10) BLS 1차 확인 완료</span></div>
-        <span class="stale-note">출처: BLS</span>
+        <div><span class="ops-note">휘발유 영향·control group 수치는 단일 2차 출처(TheStreet) — 확인필요.</span></div>
+        <span class="stale-note">출처: U.S. Census Bureau</span>
       </div>
       
       <div class="watch-item">
         <span class="badge-status badge-dormant">기보도</span>
-        <strong>임시예산(CR) 상원 82-14 통과 — 셧다운 회피, 3/19까지 연방 재정 유지</strong> <span class="stale-note">(Senate passes stopgap bill, averting government shutdown (Dec 11, 2026))</span>
-        <p>상원은 12/11 임시예산안(CR·Continuing Resolution)을 82-14로 통과시켜 자정 시한 전 셧다운을 피했다(절차투표는 85-14). 하원은 12/10 전후 344-74로 선통과, 대통령 서명 단계. 다수 연방 프로그램을 현 수준으로 3/19까지 유지하고 보훈·군사건설·입법부 FY2027 예산은 9월까지 확정. SNAP(식품 보조) 주정부 분담 의무는 2년 유예. 국방수권법·농업법·FISA 702 연장 등 확대 패키지는 불발로 미완. 2차 보도 간 하원 표결일(수요일 vs 12/10) 표기 차이 있음, 서명 여부는 확인필요.</p>
-        <div class="explain-box">CR은 정식 예산이 합의되지 않았을 때 기존 수준으로 정부 운영을 임시 연장하는 법안이다. 통과 못 하면 셧다운(정부 일시 폐쇄)으로 경제지표 발표 지연과 소비 위축 위험이 생긴다. 이번에는 3/19에 다시 시한이 돌아온다.</div>
+        <strong>신규 실업수당 청구 18.1만 건, 1969년 이후 최저 — 사이버공격으로 과소 집계 가능성</strong> <span class="stale-note">(Initial jobless claims fall to 181,000, lowest since 1969; cyberattacks on state systems may distort)</span>
+        <p>美 노동부가 12/17 발표한 12/12 주간 신규 실업수당 청구는 18.1만 건으로 전주(19.5만 건, 수정치)보다 1.4만 건 줄었다. 예상(약 19.5만 건)을 크게 밑돌았다. 4주 이동평균은 18.7만 건, 계속 청구는 168.3만 건으로 3만 건 늘었다(2차). Reuters는 최소 17개 주의 실업보험 시스템에 사이버공격이 이어져 청구 감소폭이 부풀려졌을 수 있다고 전했다(2차).</p>
+        <div class="explain-box">신규 실업수당 청구는 매주 나오는 해고 지표다. 낮을수록 노동시장이 탄탄하다는 뜻이지만, 집계 장애로 숫자가 낮게 나왔다면 신호를 그대로 믿기 어렵다. 11월 고용 감소(-6천 명)와 엇갈리는 점도 주목된다.</div>
         
         <ul class="glossary">
-          <li><span class="term">CR</span>: Continuing Resolution, 임시 지출연장 법안</li><li><span class="term">셧다운</span>: 예산 미확정으로 연방정부 일부 업무가 중단되는 상황</li><li><span class="term">SNAP</span>: Supplemental Nutrition Assistance Program, 저소득층 식품 보조 프로그램</li>
+          <li><span class="term">계속 청구</span>: 실업급여를 계속 받고 있는 사람 수. 재취업이 어려운 정도를 보여줌</li>
         </ul>
         
-        <div><span class="ops-note">Daily 기보도(12/11 표결 결과 대기) 결과 확정: 통과. 1차(congress.gov) 미확인 — 2차 채택</span></div>
-        <span class="stale-note">출처: NPR / Government Executive</span>
+        <div><span class="ops-note">노동부 원문 미확인 — 2차 교차 채택.</span></div>
+        <span class="stale-note">출처: 美 노동부 발표 기반 보도 — Investing.com(Reuters)·Bloomberg(2차), Daily 12/18 기보도</span>
+      </div>
+      
+      <div class="watch-item">
+        <span class="badge-status badge-dormant">기보도</span>
+        <strong>일본은행 기준금리 1.5%로 인상 — 올해 세 번째, 1995년 이후 최고</strong> <span class="stale-note">(BOJ raises short-term policy rate to 1.5% (7-2 vote))</span>
+        <p>일본은행(BOJ)은 12/18 단기 정책금리를 1.25%에서 1.5%로 올렸다(7대 2, 12/21 적용). 1995년 이후 최고 수준이고, 1989년 이후 처음으로 한 해에 세 번 인상했다. 시장 예상과 일치했고, BOJ는 여건에 따라 추가 인상을 이어가겠다고 밝혔다(2차).</p>
+        <div class="explain-box">일본 금리가 오르면 싼 엔화를 빌려 해외 자산에 투자하던 '엔 캐리 트레이드' 자금이 되돌아갈 수 있다. 美 연준 인상과 겹쳐 세계 장기금리를 끌어올리는 요인이 된다.</div>
+        
+        <ul class="glossary">
+          <li><span class="term">BOJ</span>: Bank of Japan, 일본은행</li><li><span class="term">엔 캐리 트레이드</span>: 저금리 엔화로 자금을 빌려 고금리 해외 자산에 투자하는 거래</li>
+        </ul>
+        
+        
+        <span class="stale-note">출처: BOJ 성명 인용 보도(2차), Daily 12/18 기보도</span>
       </div>
       
       <div class="watch-item">
         
-        <strong>금주 전망: 11월 PPI(12/15) · 소매판매(12/16) · 필라델피아 연은(12/17)</strong> <span class="stale-note">(Week ahead Dec 14-18, 2026: PPI, Retail Sales, Empire State, Philly Fed, Housing)</span>
-        <p>1차 확인: BLS 11월 PPI(Producer Price Index·생산자물가지수) 12/15(화) 08:30 ET, Census 11월 소매판매 12/16(수) 08:30 ET. 2차 캘린더 기준: 뉴욕 연은 Empire State 제조업지수 12/15, 필라델피아 연은 제조업지수 12/17(목), 11월 주택착공은 12/15 또는 12/17로 소스 간 상이(확인필요), 12/18은 소매판매가 아니라 확인필요(트리플 위칭 만기일로 보도). PCE(Personal Consumption Expenditures·개인소비지출 물가)와 3분기 GDP 3차 추정치는 금주가 아닌 12/23 보도(2차, BEA 1차 미확인). 연준 인사 발언 일정은 확인 불가 — FOMC 직후이며 월러 이사 등의 발언 가능성은 보도되나 일정은 확인필요. 12월 FOMC 의사록은 12/30.</p>
-        <div class="explain-box">PPI는 생산자(기업)가 받는 가격으로 소비자물가의 선행 신호 역할을 하고, 소매판매는 연말 쇼핑 시즌 소비의 강도를 보여준다. 금리를 막 올린 직후라 두 지표가 추가 인상 기대를 바꿀 수 있어 시장 주목도가 높다.</div>
+        <strong>금주 전망(12/21~25) — 12/23(수) 11월 개인소득·지출(PCE)이 핵심, 12/24 조기 폐장</strong> <span class="stale-note">(Week ahead Dec 21-25: Nov personal income & outlays (PCE) Dec 23; early close Dec 24; markets closed Dec 25)</span>
+        <p>BEA(Bureau of Economic Analysis·경제분석국) 일정상 11월 개인소득·지출(PCE(Personal Consumption Expenditures·개인소비지출) 물가 포함)은 12/23 8:30am ET 발표. 직전 10월치는 개인소득 +0.7%, 명목 PCE +0.6%, 실질 PCE +0.1%, PCE 물가 +0.5%, 저축률 4.1%. 2차 보도는 같은 날 Q3 GDP 3차 추정·내구재주문·신규주택판매(10:00am)를 함께 전하나 GDP 날짜는 1차 미확인. 소비자신뢰지수(Conference Board)는 12/22(화), 신규 실업수당청구는 12/24(목) 8:30am(컨센서스 19만 건, 직전 18.1만 건 — 2차). 12/21(월)은 주요 지표 없음(뉴욕연은 노동시장 서베이 11:00am). 증시는 12/24 오후 1시 조기 폐장, 12/25 휴장. Goldman은 11월 근원 PCE를 전년비 3.29%로 추적(2차).</p>
+        <div class="explain-box">PCE 물가지수는 연준이 공식 인플레이션 목표(2%) 판단에 쓰는 지표다. CPI 직후 나오는 PCE가 예상보다 높으면 추가 금리 인상 기대가 커져 금리·성장주·금융주에 영향을 줄 수 있다. 연말에는 거래량이 얇아 변동성이 커지기도 한다.</div>
         
         <ul class="glossary">
-          <li><span class="term">PPI</span>: Producer Price Index, 생산자물가지수</li><li><span class="term">소매판매</span>: 소매업체 월간 매출. 소비 경기 지표</li><li><span class="term">Empire State / Philly Fed</span>: 뉴욕·필라델피아 연은의 지역 제조업 서베이 지수</li><li><span class="term">트리플 위칭</span>: 주가지수 선물·옵션·개별옵션 만기가 겹치는 날로 변동성 확대</li>
+          <li><span class="term">PCE</span>: Personal Consumption Expenditures, 개인소비지출. 연준이 선호하는 물가 지표(PCE 물가지수)의 기반</li><li><span class="term">저축률</span>: 가처분소득 중 소비하지 않고 저축한 비중</li><li><span class="term">신규 실업수당청구</span>: 주간 신규 실업급여 신청 건수. 고용 상황의 고빈도 지표</li><li><span class="term">GDP 3차 추정</span>: 분기 GDP의 세 번째(최종 전) 수정치</li>
         </ul>
         
-        <div><span class="ops-note">BLS PPI 일정: https://www.bls.gov/schedule/news_release/ppi.htm. 연준 발언·주택·Philly Fed 날짜는 2차(investrade, TD, Newsquawk) 기반</span></div>
-        <span class="stale-note">출처: BLS / Census Bureau</span>
+        <div><span class="ops-note">PCE 12/23은 BEA 1차 확인. GDP 3차 추정 날짜·청구건수 요일/컨센서스는 2차(Newsquawk·ActionForex·Regards of Wall Street)만 — 확인필요. 소비자신뢰지수 12/22는 2차 단일.</span></div>
+        <span class="stale-note">출처: BEA</span>
       </div>
       
     
@@ -499,72 +513,30 @@
       
       <div class="watch-item">
         
-        <strong>HY OAS 376bp, 11/20 고점 수준 재확대 - 임계 미달</strong>
-        <p>하이일드(HY·투기등급 회사채) OAS(Option-Adjusted Spread·국채 대비 가산금리)가 12/10 기준 376bp로 직전 주 12/3(348bp) 대비 +28bp 확대되어 11/20 고점과 같아졌다. IG(투자등급) OAS는 97bp(+4bp)로 상대적으로 안정적이다. fetch_market.py 임계 판정(수준 500bp, 5일 +75bp, IG 5일 +25bp)은 모두 미달이다.</p>
-        <div class="explain-box">신용 스프레드는 기업이 국채보다 더 얹어 내는 이자로, 커질수록 시장이 부도·유동성 위험을 크게 본다는 뜻이다. HY는 위험회피 심리에 먼저 반응하고 IG는 늦게 반응하므로, HY만 오르고 IG가 잠잠하면 아직 '선별적 스트레스' 단계로 해석한다.</div>
+        <strong>연말 美 자금시장 스트레스는 제한적(SOFR가 실효 연방기금금리 상회)</strong>
+        <p>Reuters(12/18)에 따르면 SOFR(Secured Overnight Financing Rate·익일물 담보부 조달금리)가 연준의 실효 연방기금금리를 웃돌아 레포(환매조건부채권) 시장 긴축 여부가 거론됐으나, 연준의 준비금관리매입(RMP)이 연말 변동성 완충 장치로 평가된다. 부채한도 리스크는 향후 변수로 언급.</p>
+        <div class="explain-box">연말에는 은행이 대차대조표를 줄여 단기 자금시장 금리가 오르기 쉽다. 연준이 단기국채를 사들여 지준(은행 예치금)을 보충하면 이런 압력이 완화된다.</div>
         
         <ul class="glossary">
-          <li><span class="term">OAS</span>: Option-Adjusted Spread. 옵션 효과를 제거한 국채 대비 회사채 가산금리.</li><li><span class="term">HY/IG</span>: High Yield(투기등급) / Investment Grade(투자등급) 회사채.</li><li><span class="term">bp</span>: basis point. 0.01%p, 100bp=1%p.</li>
+          <li><span class="term">SOFR</span>: 미 국채 담보 익일물 대출 금리로 달러 단기자금 조달비용의 기준</li><li><span class="term">RMP(Reserve Management Purchases·준비금관리매입)</span>: 연준이 지준을 충분히 유지하려고 단기국채를 매입하는 조치</li><li><span class="term">레포(repo)</span>: 국채를 담보로 하루~수일 단위로 자금을 빌리는 단기 시장</li>
         </ul>
         
-        
-        <span class="stale-note">출처: FRED BAMLH0A0HYM2 / BAMLC0A0CM (fetch_market.py weekly)</span>
+        <div><span class="ops-note">RMP 규모(월 약 100억 달러)와 정책금리 수준은 예측시장 페이지 인용으로 1차(NY Fed·연준) 미확인 — 수치 보류</span></div>
+        <span class="stale-note">출처: Reuters via Kitco/Zawya</span>
       </div>
       
       <div class="watch-item">
         
-        <strong>AI 데이터센터 채권 약세 - 신주 발행 둔화</strong>
-        <p>11월 초 주식 급락 때 HY 스프레드가 348bp로 2025년 5월 이후 최대를 기록했고 B등급 스프레드는 367bp였다. 2025년 초 이후 발행된 데이터센터 증권의 약 80%가 발행 시점보다 넓은 스프레드로 거래된다(Bloomberg 집계, 시점 미상). 초대형 클라우드 사업자(하이퍼스케일러)는 11~12월 채권 발행이 뜸해졌고, 2026년 발행 채권의 약 60%가 하락, 평균 총수익률 약 -1.8%라는 보도가 있다(2차 출처, 수치 확인필요).</p>
-        <div class="explain-box">AI 인프라 투자는 회사채와 사모대출로 상당 부분 조달된다. 이 채권 가격이 내리면 신규 조달 비용이 올라 투자 속도가 느려지고, 이는 다시 관련 기업 실적과 신용 평가에 영향을 준다. 12/10 증시 급락과 연준 인상이 겹쳐 이 경로의 위험이 커진 상태다.</div>
+        <strong>HY 스프레드 11월 중순 수준 대비 확대 유지, CCC 등급 양극화</strong>
+        <p>CME 리서치는 11월 19일 HY OAS(Option-Adjusted Spread·옵션조정 스프레드)가 약 3.44%로 역사적 저점권이라 평가했고, 같은 시기 CCC 등급 스프레드는 2020년 7월 이후 최고 수준으로 벌어졌다는 보도가 있다. 이번 주 HY OAS는 365bp.</p>
+        <div class="explain-box">HY OAS는 투기등급 회사채가 국채보다 더 얹어 주는 금리로, 클수록 시장이 부도 위험을 크게 본다. 전체는 안정적이어도 최하위 등급만 벌어지면 취약 기업 부담이 커진다는 신호다.</div>
         
         <ul class="glossary">
-          <li><span class="term">하이퍼스케일러</span>: Amazon, Alphabet, Meta, Microsoft, Oracle 등 초대형 클라우드·AI 인프라 투자 기업.</li><li><span class="term">B등급 스프레드</span>: HY 중 중간 하위 등급(B)의 가산금리. 데이터센터 채권 다수가 이 구간.</li>
+          <li><span class="term">OAS</span>: 옵션 효과를 제거한 국채 대비 회사채 가산금리</li><li><span class="term">CCC</span>: 투기등급 중 가장 낮은 신용등급대로 부도 위험이 높음</li>
         </ul>
         
-        <div><span class="ops-note">발행 총액(약 2,790억 달러)은 2차 출처 단일 보도라 본문에서 제외, 확인필요.</span></div>
-        <span class="stale-note">출처: IG.com, Finimize, Bloomberg Law, Cryptobriefing(Fortune 인용)</span>
-      </div>
-      
-      <div class="watch-item">
-        
-        <strong>SRF(상시 레포 창구) 월말 대규모 사용 - 연말 점검 포인트</strong>
-        <p>은행들이 11/27~11/30 이틀간 SRF(Standing Repo Facility·연준 상시 레포)에서 약 648억 달러를 차입했다. 2025년 말 하루 기록은 746억 달러(12/31)다. 12월 연말 결산 구간(12/31)이 2026년 압력의 시험대다.</p>
-        <div class="explain-box">SRF는 은행이 국채를 담보로 연준에서 단기자금을 빌리는 창구다. 사용이 급증하면 민간 레포시장 자금이 빡빡하다는 신호이고, 특히 분기말·연말에 반복된다. 금리 인상 국면에서는 은행 자금 비용이 더 민감해진다.</div>
-        
-        <ul class="glossary">
-          <li><span class="term">SRF</span>: Standing Repo Facility. 연준이 담보부로 은행에 단기자금을 공급하는 상시 창구(현재 standing repo operations로 개칭).</li><li><span class="term">SOFR</span>: Secured Overnight Financing Rate. 미 국채 담보 익일물 레포 금리.</li>
-        </ul>
-        
-        <div><span class="ops-note">12월 SRF 일별 수치와 SOFR 수치는 검색에서 확인되지 않음. NY Fed 공표 데이터로 재확인 필요.</span></div>
-        <span class="stale-note">출처: 247wallst, Reuters/StreetInsider, Investing.com</span>
-      </div>
-      
-      <div class="watch-item">
-        
-        <strong>SLOOS 2026-10: 기업대출 기준 대체로 불변, CRE는 강화</strong>
-        <p>연준 SLOOS(Senior Loan Officer Opinion Survey·은행 대출담당자 설문) 10월 조사에서 대·중견 기업 대출 기준은 거의 변화 없고 소기업은 강화, 상업용 부동산(CRE)은 전 범주 강화·수요 약화였다. 이번 주 신규 발표는 없다.</p>
-        <div class="explain-box">SLOOS는 은행이 대출을 조이는지 풀어주는지를 분기마다 보여준다. 기준 강화가 넓어지면 신용 경색의 선행 신호로 본다. 현 시점에서는 은행 대출 기준 자체는 크게 조이지 않았다.</div>
-        
-        <ul class="glossary">
-          <li><span class="term">CRE</span>: Commercial Real Estate. 상업용 부동산.</li>
-        </ul>
-        
-        
-        <span class="stale-note">출처: federalreserve.gov SLOOS 2026-10</span>
-      </div>
-      
-      <div class="watch-item">
-        
-        <strong>사모신용/BDC: 환매 압력과 소프트웨어 AI 리스크 지속</strong>
-        <p>비상장 BDC 상위 12곳의 2026년 1분기 환매 요청이 평균 12.1%로, 통상 제한선 5%를 크게 웃돌았고 7곳이 환매를 5%로 제한했다. BIS는 직접대출의 소프트웨어 기업 대출을 약 1,150억 달러로 추정하며 아직 실현 손실은 뚜렷하지 않다고 했다. AI 데이터센터 대출과 BDC 직접 연계 노출을 보여주는 12월 자료는 확인되지 않았다.</p>
-        <div class="explain-box">BDC(Business Development Company)는 중소·중견기업에 사모대출을 하는 펀드다. 비상장 BDC는 투자자 환매에 제한을 두는데, 환매 요청이 몰리면 사모신용 전반의 유동성 우려로 번진다. 은행 규제 밖이라 투명성이 낮아 시장이 민감하게 본다.</div>
-        
-        <ul class="glossary">
-          <li><span class="term">BDC</span>: Business Development Company. 사모대출을 주로 하는 펀드 구조.</li><li><span class="term">게이팅</span>: 환매 요청이 한도를 넘을 때 환매를 제한하는 조치.</li>
-        </ul>
-        
-        <div><span class="ops-note">Blue Owl 환매 중단 여부는 출처 간 상충 - 본문 제외, 확인필요.</span></div>
-        <span class="stale-note">출처: BIS, PGIM, WithIntelligence</span>
+        <div><span class="ops-note">주간 범위(최근 7일) 밖 배경 자료. 수치는 2차 보도</span></div>
+        <span class="stale-note">출처: CME Group Economic Research; Crypto Briefing</span>
       </div>
       
     
@@ -578,44 +550,30 @@
       
       <div class="watch-item">
         
-        <strong>폴리실리콘 232조 관세 12/4 발효 - 15% 관세 및 최저수입가격</strong> <span class="stale-note">(Section 232 tariffs and minimum import prices on polysilicon and derivatives (Proclamation 11052))</span>
-        <p>8/6 포고문 11052호에 따른 폴리실리콘 및 파생품(잉곳·웨이퍼·셀·모듈) 15% 관세와 최저수입가격 조치가 12/4 발효됐다. 영국 10%, 일본·한국·대만·EU·스위스는 합산 15% 수준으로 조정되며, 반덤핑·상계관세·301조 관세와 중복 적용(non-stacking 조항 없음)된다는 법무법인 분석이 있다. 상무부는 기업별 현지투자(onshoring) 계획 승인으로 관세를 경감할 수 있다.</p>
-        <div class="explain-box">232조는 국가안보를 이유로 수입을 제한하는 통상확장법 조항이다. 태양광 공급망 비용 상승과 미국 내 폴리실리콘 제조에 대한 정책 지원 신호로, 태양광 설치·개발 업체와 소재 업체에 영향을 준다.</div>
+        <strong>USTR, 과잉설비 관련 무역법 301조 조사에서 14개 교역국 대상 신규 관세안 제시 — 의견서·청문회 일정 진행 중</strong> <span class="stale-note">(USTR proposes Section 301 excess-capacity tariffs on 14 trading partners; comment and hearing schedule set for January 2027)</span>
+        <p>USTR(미국 무역대표부)은 11월 25일 구조적 과잉설비(structural excess capacity) 조사에서 16개 조사 대상 중 14곳의 관행이 301조상 '조치 가능'하다고 판정하고 신규 관세안을 제시했다. 제안 세율은 다수 주요 교역국 최대 15%, 베트남 최대 35%이며, 중국은 기존 강제노동 301조 관세와 합산 시 최대 20%다. 원칙적으로 기존 강제노동 301조 관세를 차감한 방식(둘 중 높은 쪽 적용)으로 설계됐다. 서면의견 마감은 2027-01-05, 공청회는 2027-01-25 시작(브라질 별도 공청회 2027-01-14)이다. 아직 발효된 조치가 아닌 제안 단계다. 이번 주(W52) 신규 발표는 검색에서 확인되지 않았다.</p>
+        <div class="explain-box">무역법 301조는 외국의 불공정 무역 관행에 대해 미국이 관세 등 보복조치를 취할 수 있게 하는 법 조항이다. IEEPA(국제비상경제권한법) 기반 관세가 대법원 판결 이후 종료되면서 301조·122조·232조 같은 다른 법적 근거가 관세 정책의 중심이 되었다. 제안 단계에서 의견수렴을 거쳐 확정되므로, 1월 공청회 전후로 최종 세율과 시행 시점이 시장의 관세 불확실성 요인이 된다.</div>
         
         <ul class="glossary">
-          <li><span class="term">Section 232</span>: 통상확장법 232조, 국가안보 근거 수입 관세·제한 권한</li><li><span class="term">최저수입가격</span>: 그 이하로는 수입 불가하거나 추가 관세가 붙는 가격 하한</li>
+          <li><span class="term">USTR</span>: 미국 무역대표부. 통상협상과 301조 조사를 담당하는 행정부 기관.</li><li><span class="term">Section 301(무역법 301조)</span>: 외국의 불공정 무역 관행에 대해 조사 후 관세 등 조치를 허용하는 미국 법 조항.</li><li><span class="term">구조적 과잉설비(structural excess capacity)</span>: 수요를 크게 넘는 생산능력으로 저가 수출이 늘어 타국 산업을 압박하는 현상.</li>
         </ul>
         
-        <div><span class="ops-note">발효일 12/4는 2차 법률자문 요약 기준, 백악관 팩트시트(8월)와 연방관보로 교차 가능.</span></div>
-        <span class="stale-note">출처: White House (Fact Sheet, 8월) / Thomson Reuters, White & Case (2차)</span>
+        <div><span class="ops-note">1차(USTR/Federal Register) 직접 미확인 — 2차(로펌 알림) 교차 채택. 세율 중복 적용 여부는 매체별 상이, Federal Register 확인 필요.</span></div>
+        <span class="stale-note">출처: Covington / Wiley (law-firm alerts, 2차); USTR 1차 원문 직접 확인 못함</span>
       </div>
       
       <div class="watch-item">
-        
-        <strong>Section 301 강제노동 관세 - 주간 신규 발표 미확인, 법원 심리 진행 중</strong> <span class="stale-note">(USTR Section 301 forced-labor tariffs: no new December action found)</span>
-        <p>강제노동 수입 금지 미비를 이유로 한 Section 301 관세는 7/24 60개 경제권에 10~12.5%로 발효됐고, 6월의 14개 경제권 10% 제안은 최종안에서 확장됐다. 국제무역법원(CIT)은 9/30 심리했으며 판결 전까지 관세 납부는 유지된다. 별도의 과잉생산능력 301 조사 결과 발표가 예고돼 있다. 이번 주 신규 USTR 공식 발표는 검색에서 확인되지 않았다.</p>
-        <div class="explain-box">301조는 불공정 무역관행에 대한 USTR 보복관세 권한이다. 법원 판결이나 과잉생산능력 조사 결과는 관세율을 바꿀 수 있는 이벤트다.</div>
-        
-        <ul class="glossary">
-          <li><span class="term">USTR</span>: 미국 무역대표부, 통상협상·301조 조사 담당</li><li><span class="term">CIT</span>: 미국 국제무역법원</li>
-        </ul>
-        
-        <div><span class="ops-note">watchlist 항목 설명(11/25 14개국 제안·의견수렴 중)과 검색 결과(6월 제안, 7월 최종 발효)가 불일치. 메인이 watchlist 기재 내용을 재점검 필요. 12월 신규 1차 발표 미확인.</span></div>
-        <span class="stale-note">출처: USTR (7월 보도자료) / Federal Register 2026-07-28</span>
-      </div>
-      
-      <div class="watch-item">
-        
-        <strong>캐나다 Section 338 50% 관세 - 10/30 품목 조정 이후 신규 변경 미확인</strong> <span class="stale-note">(Section 338 50% tariffs on Canadian goods: last found modification effective Oct 30)</span>
-        <p>7/20 포고문 11048호의 캐나다산 일부 품목 50% 관세(8월 하순 발효)는 9월 품목 확대를 거쳐 10/23 포고문으로 22개 세번 제외·100개 추가(10/30 발효)됐다. 12월 신규 변경은 검색에서 확인되지 않았다. USMCA 원산지 충족 여부와 무관하게 적용되고 232조와 중복된다.</p>
-        <div class="explain-box">1930년 관세법 338조는 차별 대우 국가에 대한 추가 관세 권한으로 거의 사용되지 않던 조항이다. 캐나다 관세는 자동차·유제품·주류 등에 영향을 주며 수시 개정이 가능해 품목 변동 리스크가 지속된다.</div>
+        <span class="badge-status badge-dormant">기보도</span>
+        <strong>러트닉 상원 청문회 — 엔비디아 칩 중국 유출 '메가스피드' 임원 기소 임박 발언</strong> <span class="stale-note">(Lutnick at Senate Banking export-control oversight hearing: expects Megaspeed executive indictment 'soon')</span>
+        <p>러트닉 美 상무장관은 12/17 상원 은행위원회 '수출통제 감독' 청문회에서, 싱가포르 업체 메가스피드(Megaspeed)의 엔비디아 칩 구매를 막는 건 자신의 일이 아니었고 지연은 여러 부처가 얽힌 절차 탓이라고 주장했다(CBS·CNBC, 2차). 밀수가 일어난다는 점은 인정했고, 메가스피드 임원이 법무부(DOJ)에 곧 기소될 것으로 본다고 했다(NBC, 2차). 위원회는 청문회 뒤 엔비디아 법무총괄·이사회와 상무부 차관에게 증언을 요청하는 서한을 보냈다(2차). 앞서 12/16 트럼프 대통령은 젠슨 황 CEO를 공개 지지했다(2차).</p>
+        <div class="explain-box">수출통제는 美 정부가 첨단 AI 칩의 중국 반출을 막는 규제다. 우회 수출이 드러나면 통제가 더 강해지거나 기업에 벌금·제재가 내려질 수 있어 엔비디아 등 반도체주의 위험 요인이 된다.</div>
         
         <ul class="glossary">
-          <li><span class="term">Section 338</span>: 1930년 관세법 338조, 차별적 대우국 상품에 최대 50% 추가 관세 부과 권한</li><li><span class="term">USMCA</span>: 미국·멕시코·캐나다 무역협정</li>
+          <li><span class="term">수출통제(export controls)</span>: 안보상 민감한 기술·제품의 해외 반출을 정부가 제한하는 제도</li><li><span class="term">DOJ</span>: Department of Justice, 美 법무부</li>
         </ul>
         
-        <div><span class="ops-note">10월 이후 정보 공백, CBP CSMS로 최신 HTS 부록 확인 권장.</span></div>
-        <span class="stale-note">출처: White House (포고문 부록) / CBP, BDO, Troutman (2차)</span>
+        
+        <span class="stale-note">출처: CBS News·CNBC·NBC News·PBS(2차), Daily 12/17·12/18 기보도</span>
       </div>
       
     
@@ -628,45 +586,59 @@
     
       
       <div class="watch-item">
-        
-        <strong>호르무즈 해협 선박 피격 지속 — LNG선·유조선 연쇄 피격 및 美 봉쇄 집행 (12/4~12/7)</strong>
-        <p>12/6 美 중부사령부(CENTCOM·미군 중동 지역 사령부)가 대이란 해상봉쇄를 위반하려던 유조선 'Fogas'를 타격했고, 12/7에는 Khasab(오만 북단) 인근에서 LNG(액화천연가스) 운반선이 미확인 발사체에 피격됐다. 12/2 'Glasgow'호 피격에 이어 일주일 안에 두 번째 LNG선 피해다. gCaptain 보도로는 12/4 이후 UAE 연안에서 유조선 5척이 추가 피격됐다(2차 보도, 당사자 발표·독립 검증 일부 미확인).</p>
-        <div class="explain-box">호르무즈 해협은 세계 해상 원유·LNG 운송의 핵심 길목입니다. 선박 피격이 이어지면 실제 공급 차질과 운임·전쟁위험보험료 상승으로 이어져 에너지·운송 섹터에 직접 영향을 줍니다.</div>
+        <span class="badge-status badge-dormant">기보도</span>
+        <strong>IRGC '새 단계' 선언·호르무즈 통항 약 80% 감소 지속</strong>
+        <p>12/16 이란 혁명수비대(IRGC)가 유조선 4척 화재를 주장하며 해상 통제의 '새 단계'를 선언했다. 로이터는 검증하지 못했다. 영국 해사기관 UKMTO는 12/10~16 통항이 전쟁 전보다 약 80% 적다고 집계했다. 루비오 국무장관은 12/19 에너지 흐름이 80% 복구됐다고 했지만 분쟁 해결은 멀다고 인정했다. 이란은 2027-01-01부터 이스라엘 항구 기항 선박을 24개월 통항 금지한다고 발표했다. 이 금지는 발표 단계다. fetch_market.py 기준(12/22 장전) WTI $84.58·Brent $91.48로, 전주 Weekly 때(WTI $77.89·Brent $85.52)보다 각각 $6.69·$5.96 높다.</p>
+        <div class="explain-box">호르무즈 해협은 세계 해상 원유 물동량의 약 4분의 1이 지나는 요충지다. 통항 제한이 길어지면 유가와 에너지·운송·방산 업종에 영향을 준다.</div>
         
         <ul class="glossary">
-          <li><span class="term">CENTCOM</span>: 미국 중부사령부. 중동 지역 미군 작전을 총괄</li><li><span class="term">LNG</span>: 액화천연가스. 발전·난방용 연료로 해상 운송 의존도가 높음</li><li><span class="term">UKMTO</span>: 영국 해사무역작전국. 해상 선박 공격·위험 경보를 발표하는 기관</li>
+          <li><span class="term">IRGC</span>: 이란 혁명수비대. 이란의 정규군과 별개인 최정예 군사조직</li><li><span class="term">UKMTO</span>: 영국 해상무역작전청. 선박 피격·위협을 집계·경보하는 기관</li><li><span class="term">AIS</span>: 선박자동식별장치. 선박 위치 신호</li>
         </ul>
         
-        <div><span class="ops-note">1차(CENTCOM·UKMTO 원문) 미확인 — 2차 보도 기준 채택. 독립 검증 시 last_material_update 2026-12-07 확정</span></div>
-        <span class="stale-note">출처: Seatrade Maritime, gCaptain (2차)</span>
+        <div><span class="ops-note">'선언≠해소' 적용: 통항 복구 주장은 선언으로 보고 active 유지. 80% 복구 발언과 80% 감소 집계는 상충 — 확인필요.</span></div>
+        <span class="stale-note">출처: Al Jazeera, Gulf News, Reuters 인용</span>
+      </div>
+      
+      <div class="watch-item">
+        
+        <strong>러-우크라이나 명절 휴전 3회 보도·포로교환</strong>
+        <p>트럼프가 푸틴이 명절 휴전에 동의했다고 밝혔다. 보도된 일정은 12/24~26, 12/31~1/2, 1/6~8이다. 12/25 휴전은 일부 매체에서 불확실하다고 했다. 12/16에는 벨라루스에서 포로교환이 이뤄졌다. 페스코프 크렘린 대변인은 연말 전 3자 협상은 없다고 했다.</p>
+        <div class="explain-box">정식 휴전이 아니라 단기 명절 휴전이다. 종전 기대는 에너지·방산·곡물 가격에 영향을 줄 수 있으나 핵심 영토 쟁점은 그대로다.</div>
+        
+        <ul class="glossary">
+          <li><span class="term">3자 협상</span>: 미국·러시아·우크라이나가 참여하는 협상</li>
+        </ul>
+        
+        <div><span class="ops-note">'선언≠해소' 적용: 한시 휴전은 monitoring 전이 신호로도 불충분. 전체 패키지 일부 미확정.</span></div>
+        <span class="stale-note">출처: Al Jazeera, IBTimes, Latin Times</span>
+      </div>
+      
+      <div class="watch-item">
+        
+        <strong>중국 로봇 수출통제 신설, 무역휴전 연장 이행 약속</strong>
+        <p>12/2 중국이 첨단 로봇과 부품에 대한 글로벌 수출통제를 도입했다고 보도됐다. 12/17에는 중국이 무역휴전 연장을 이행하겠다고 밝혔다는 헤드라인이 나왔다. 희토류 수출통제 유예 연장 보도도 있다. 휴전 시한은 2027-01-10이라는 보도가 있으나 최신 여부는 확인필요다.</p>
+        <div class="explain-box">미·중은 관세와 수출통제를 서로 유예하는 휴전 상태다. 통제 품목이 늘면 반도체·로봇·희토류 공급망 업종에 부담이 된다.</div>
+        
+        <ul class="glossary">
+          <li><span class="term">희토류</span>: 전기차·반도체·방산 부품에 쓰이는 희귀 금속 원소군</li>
+        </ul>
+        
+        <div><span class="ops-note">대부분 헤드라인 수준으로 1차 미확인 — 2차 기준.</span></div>
+        <span class="stale-note">출처: Bloomberg Government, Thompson Hine, China Briefing</span>
       </div>
       
       <div class="watch-item">
         <span class="badge-status badge-dormant">기보도</span>
-        <strong>이스라엘 아이젠코트 신임 총리 취임 — 이란 긴장 완화 기대에 Brent 급락, 실질 변화는 미확인</strong>
-        <p>12/10~11 가디 아이젠코트(Gadi Eisenkot)가 네타냐후를 대체해 총리가 됐고 소수정부를 구성했다는 보도가 나왔다. 일부 매체는 이스라엘의 단독 대이란 공격 가능성이 줄었다는 해석과 함께 Brent(북해산 브렌트유)가 5% 넘게 하락해 8월 이후 최저(85달러 아래)라고 전했다. 같은 시기 美 하원의 對이란 군사개입 제한 결의 통과도 유가 하락 요인으로 거론됐다. 그러나 이란의 해협 재개방 조건 변화, 미·이란 협상 재개, 통항량 회복은 검색범위에서 확인되지 않았고, 같은 주 12/6~7 선박 피격과 美 봉쇄는 계속됐다. fetch_market.py 기준 WTI $77.89(주간 -4.54%), Brent $85.52로 전주 $92.08보다 $6.56 낮다.</p>
-        <div class="explain-box">유가는 실제 공급이 늘어서가 아니라 '전쟁이 줄어들 것'이라는 기대만으로도 크게 움직입니다. 다만 기대와 달리 해협이 실제로 열리지 않으면 유가가 다시 반등할 수 있어, 선언·정치 변화와 물리적 통항 회복을 구분해 봐야 합니다.</div>
+        <strong>지부티 앞바다 유조선 침몰, 후티 연루 미확인</strong>
+        <p>12/16 지부티 북동 약 33해리에서 유조선이 미확인 발사체에 피격돼 침몰했다. 선원 4명이 실종됐다. 후티 반군의 성명은 없고 연루는 확인되지 않았다. 8/24 이후 홍해에서 확인된 상선 공격은 없었다.</p>
+        <div class="explain-box">홍해·아덴만은 수에즈 운하로 이어지는 핵심 해운로다. 공격이 재개되면 운임과 유가에 영향을 준다.</div>
         
         <ul class="glossary">
-          <li><span class="term">Brent</span>: 북해산 브렌트유. 국제 원유 가격의 대표 벤치마크</li><li><span class="term">소수정부</span>: 의회 과반 의석 없이 구성된 정부. 정책 추진력이 제한될 수 있음</li>
+          <li><span class="term">후티</span>: 예멘 무장 조직. 이란 지원을 받는 것으로 알려짐</li>
         </ul>
         
-        <div><span class="ops-note">선언≠해소 — 이스라엘 정권 교체는 기대 요인일 뿐 호르무즈 통항·미이란 협상의 실질 변화는 미확인. 매체별 Brent 수치 불일치로 fetch_market.py 산출값만 사용.</span></div>
-        <span class="stale-note">출처: Upstream Online, Ynet News, Longbridge, CryptoBriefing (모두 2차·일부 어그리게이터)</span>
-      </div>
-      
-      <div class="watch-item">
-        
-        <strong>후티 — 12월 신규 공격 미확인, 사우디 홍해 항구 위협은 지속</strong>
-        <p>11월 말 사우디 주도 호데이다 공습 이후 후티(예멘 반군)가 제다·지잔·얀부 항구를 타격 대상으로 지목했으나, 12월 중 실제 홍해 선박 공격은 검색범위에서 확인되지 않았다.</p>
-        <div class="explain-box">홍해는 호르무즈와 함께 에너지 수송의 두 번째 병목입니다. 후티가 실제 공격에 나서면 이중 병목으로 유가·운임이 추가 급등할 수 있어 위협 단계라도 모니터링합니다.</div>
-        
-        <ul class="glossary">
-          <li><span class="term">후티(Houthis)</span>: 예멘 북부를 장악한 친이란 무장세력</li>
-        </ul>
-        
-        <div><span class="ops-note">'위협≠실행' 원칙 적용 — 상태 변화 없음</span></div>
-        <span class="stale-note">출처: Seatrade Maritime (2차)</span>
+        <div><span class="ops-note">귀속 미확인 — 확인 시 severity 재평가.</span></div>
+        <span class="stale-note">출처: Al Jazeera, gCaptain, UKMTO 인용</span>
       </div>
       
     
@@ -680,96 +652,68 @@
       
       <div class="watch-item">
         <span class="badge-status badge-dormant">기보도</span>
-        <strong>AI 데이터센터 공사 지연 보도에 12/10 美 증시 -3% — 엔비디아 $125.57</strong> <span class="stale-note">(Nscale slows West Virginia data center build for Anthropic; Rowan halts 400MW Texas site)</span>
-        <p>엔비디아가 투자한 클라우드 업체 Nscale이 Anthropic에 공급할 웨스트버지니아 대형 데이터센터 공사를 늦추고 추가 자금을 구한다는 보도가 나왔다(2차). 같은 날 Rowan Digital Infrastructure도 텍사스 400MW 데이터센터 공사를 멈췄다는 보도가 있었다(2차). 12/10 S&P500 -2.91%, 나스닥 -3.03%, 다우 -3.13%로 11개 섹터가 모두 내렸고, 엔비디아 $125.57(-5.46%), SOX 8,794.95(-4.69%)였다(yfinance). 주간으로 S&P500 -3.16%, 나스닥 -2.48%, 다우 -3.48%다(yfinance).</p>
-        <div class="explain-box">AI 데이터센터 투자는 반도체·전력·건설 수요를 끌어온 핵심 동력이다. 공사 지연은 '자금 조달이 수요를 못 따라간다'는 신호로 읽혀, 전주 OpenAI 매출 우려에 이어 AI 투자 사이클의 지속성 의심을 키웠다.</div>
+        <strong>AI 반도체 급반등 — 엔비디아 12/17 +11.75%, Anthropic 칩 구매용 약 170억 달러 차입 협의 보도</strong> <span class="stale-note">(Anthropic in talks to borrow ~$17B to buy Nvidia chips (Bloomberg); chip stocks rally)</span>
+        <p>12/14~15에는 엔비디아가 $119.22(12/15 종가)로 2025년 5월 이후 최저까지 밀렸고, 나스닥은 12/16 고점 대비 -10% 조정 국면에 들어섰다(2차). 그러다 Anthropic이 골드만삭스·아폴로 등과 엔비디아 칩 구매용 약 170억 달러 차입을 협의 중이라는 Bloomberg 보도(2차)와, 미국이 대중 반도체 수출을 완화할 수 있다는 보도가 겹쳤다. 12/17 S&P500 +3.19%, 나스닥 +4.14%, 엔비디아 $137.77(+11.75%), 필라델피아 반도체지수(SOX) +8.65%였다(yfinance). 엔비디아는 12/21 $141.44로 마감했다(yfinance).</p>
+        <div class="explain-box">전주 '데이터센터 공사 지연'으로 커졌던 AI 투자 의심이, 대형 고객이 빚을 내서라도 칩을 사겠다는 소식에 한 주 만에 되돌려졌다. 다만 차입에 의존한 투자라는 점은 자금 조달 위험이 사라진 게 아니라는 뜻이기도 하다.</div>
         
         <ul class="glossary">
-          <li><span class="term">MW</span>: 메가와트. 데이터센터 규모를 전력 용량으로 표시</li><li><span class="term">SOX</span>: 필라델피아 반도체지수</li>
+          <li><span class="term">SOX</span>: 필라델피아 반도체지수</li><li><span class="term">조정 국면</span>: 직전 고점 대비 10% 이상 하락한 상태</li>
         </ul>
         
-        
-        <span class="stale-note">출처: GuruFocus·Schwab·TheStreet(2차), 지수·개별주 yfinance, Daily 12/11 기보도</span>
+        <div><span class="ops-note">Anthropic 차입 규모는 단일 계열 2차 보도 — 확인필요.</span></div>
+        <span class="stale-note">출처: Bloomberg 인용 보도·Motley Fool·Yahoo Finance(2차), 지수·종목 yfinance, Daily 12/17·12/18 기보도</span>
       </div>
       
       <div class="watch-item">
         <span class="badge-status badge-dormant">기보도</span>
-        <strong>엔비디아, 연장 마감일(12/9)에 10-Q 제출 — '중대한 내부통제 취약점' 공시는 남아</strong> <span class="stale-note">(Nvidia files delayed 10-Q on extended deadline; discloses material weakness in internal controls)</span>
-        <p>엔비디아는 12/4 12b-25로 5일 연장을 신청한 뒤 마지막 날인 12/9에 3분기 10-Q를 낸 것으로 보도됐다(2차). 연장 기간 안이라 나스닥 위반 통지는 피했다. 다만 재무보고 내부통제에 '중대한 취약점(material weakness)'이 있다고 공시했고, 이사회 조사는 전 영업총괄과 고객사 관계, 수출통제 위반 여부를 들여다보고 있다(2차). 젠슨 황 CEO는 12/10 하원 정보위원회 비공개 청문회에 출석했다(2차).</p>
-        <div class="explain-box">'중대한 취약점'은 재무제표 오류를 내부통제가 제때 막지 못할 수 있다는 뜻이다. 재작성 없이 끝나도 감사·규제 리스크가 남아 시총 1위권 종목의 할인 요인이 된다.</div>
+        <strong>마이크론, 사상 최대 매출·가이던스 상회에도 주가 하락</strong> <span class="stale-note">(Micron FQ1 record revenue $63.61B, FQ2 guide $68B; shares fall)</span>
+        <p>마이크론(MU)은 12/17 장 마감 후 2027 회계연도 1분기 매출 636.1억 달러(예상 약 621억 달러), 조정 EPS $39.93(예상 $38.44)을 냈다. 2분기 매출 가이던스는 680억 달러±15억 달러, 자사주 매입 한도는 360억 달러 늘렸다(IR 보도자료 기반 보도, 2차). 그러나 美 수출통제, 중국 소비자 수요 둔화, 데이터센터 규제 강화를 역풍으로 언급했다(2차). 주가는 12/17 $859.81에서 12/18 $806.37, 12/21 $800.00으로 마감했다(yfinance).</p>
+        <div class="explain-box">마이크론은 AI 서버용 HBM(고대역폭 메모리)의 대표 공급사다. 실적이 좋아도 주가가 내린 것은 기대가 이미 높았고, 규제·중국 수요가 앞으로의 성장을 제약할 수 있다는 걱정이 커졌다는 뜻이다.</div>
         
         <ul class="glossary">
-          <li><span class="term">10-Q</span>: 美 상장사 분기 정기보고서</li><li><span class="term">material weakness</span>: 재무보고 내부통제의 중대한 결함</li>
+          <li><span class="term">HBM</span>: High Bandwidth Memory, AI 칩용 고대역폭 메모리</li><li><span class="term">가이던스</span>: 기업이 제시하는 향후 실적 전망치</li>
         </ul>
         
-        <div><span class="ops-note">10-Q 제출은 2차 보도 기준, SEC EDGAR 1차 확인필요.</span></div>
-        <span class="stale-note">출처: CNBC·NBC News·Yahoo Finance(Semafor 인용)(2차), Daily 12/8·12/10 기보도</span>
+        
+        <span class="stale-note">출처: Micron IR 보도자료 기반 보도(StockTitan·CNBC·Reuters 인용)(2차), 주가 yfinance, Daily 12/18 기보도</span>
       </div>
       
       <div class="watch-item">
         <span class="badge-status badge-dormant">기보도</span>
-        <strong>브로드컴 FY27 AI 매출 전망 $125B로 상향 vs 어도비 가이던스 실망</strong> <span class="stale-note">(Broadcom lifts FY27 AI revenue outlook to $125B; Adobe FY27 guide below consensus)</span>
-        <p>브로드컴은 4분기 매출 $35.44B(예상 $34.88B), AI 칩 매출 $22.3B를 냈고 2027회계연도 AI 매출 전망을 $115B에서 $125B로 올렸다(CNBC 2차). 어도비는 2027회계연도 매출 가이던스 $27.9~28.1B가 컨센서스 $29.05B에 못 미쳤다(2차). AI 하드웨어는 견조, AI에 잠식당하는 소프트웨어는 약세라는 구도가 이어졌다.</p>
-        <div class="explain-box">같은 'AI 수혜'라도 칩을 파는 쪽과 AI로 대체될 수 있는 소프트웨어 쪽의 실적 방향이 갈리고 있다는 점을 보여준다.</div>
+        <strong>오라클 회계 2분기 예상 상회 — 클라우드 매출 +80%, 잔여계약(RPO)은 감소</strong> <span class="stale-note">(Oracle FQ2 beat: cloud revenue +80% to $14.3B; RPO $638B vs $664B prior quarter)</span>
+        <p>오라클은 12/14 장 마감 뒤 조정 EPS $2.04(예상 $1.89), 매출 $22.09B(예상 $21.32B)를 냈고 클라우드 매출은 80% 늘어 $14.3B였다(2차). 반면 RPO(잔여계약)는 $638B로 직전 분기 $664B보다 줄었고, 분기 설비투자 $30.8B·잉여현금흐름 -$24.4B였다(2차).</p>
+        <div class="explain-box">오라클은 빚을 내 AI 데이터센터를 짓는 대표 기업이다. 매출은 늘었지만 잉여현금흐름이 큰 적자라는 점은 AI 인프라 투자의 자금 부담을 보여준다.</div>
         
         <ul class="glossary">
-          <li><span class="term">가이던스</span>: 기업이 제시하는 향후 실적 전망치</li>
+          <li><span class="term">RPO</span>: Remaining Performance Obligations, 계약됐지만 아직 매출로 잡히지 않은 금액</li><li><span class="term">잉여현금흐름</span>: 영업현금흐름에서 설비투자를 뺀 금액</li>
         </ul>
         
         
-        <span class="stale-note">출처: CNBC·Investing.com·Yahoo Finance(2차), Daily 12/10 기보도</span>
-      </div>
-      
-      <div class="watch-item">
-        <span class="badge-status badge-dormant">기보도</span>
-        <strong>테슬라 주간 -14.97% — 스페이스X와 합병 조건 합의 불발 보도</strong> <span class="stale-note">(Tesla, SpaceX fail to agree merger terms including valuation (reports))</span>
-        <p>테슬라와 스페이스X가 기업가치를 포함한 합병 조건에 합의하지 못했다는 보도(2차) 뒤 테슬라는 12/7 -10.36%였고 주간 -14.97%였다(yfinance). 양사는 크리스마스 전 조건 합의를 목표로 해왔고(CNBC 12/3, 2차), 테슬라 이사회 의장은 '합병을 보장할 수 없다'고 했다(2차).</p>
-        <div class="explain-box">테슬라는 S&P500·나스닥 상위 비중 종목이라 합병 협상의 성패가 지수와 경기소비재 업종 수익률을 크게 움직인다.</div>
-        
-        <div><span class="ops-note">합의 불발은 단일 계열 2차 보도. watchlist 신규 등록(tesla-spacex-merger, active).</span></div>
-        <span class="stale-note">출처: The Star·QNC News·CNBC(2차), yfinance, Daily 12/8 기보도</span>
+        <span class="stale-note">출처: TipRanks·FinanceFeeds(2차), Oracle IR 1차 미확인, Daily 12/15 기보도</span>
       </div>
       
       <div class="watch-item">
         
-        <strong>금주 실적: 마이크론·나이키 12/17, 오라클(일정 확인필요) — 어닝시즌 아님</strong>
-        <p>earnings_calendar.py 결과 메가캡·섹터 벨웨더 대상 발표 0건(season_active=false). 오라클·마이크론·나이키는 해당 대상 목록 밖이라 개별 하이라이트로만 언급. ORCL(2026-12-14): 오라클 FY27 2분기 실적이 장 마감 후 발표 예정(프리뷰 기준). AI 인프라 투자가 매출 성장으로 이어지는지가 관전 포인트. 결과는 발표 전이라 미확인. MU(2026-12-17): 마이크론 FY27 1분기 실적 발표 예정(프리뷰 기준). 가이던스와 HBM(고대역폭 메모리) 수급이 핵심. 프리뷰의 매출·EPS 수치는 오기 의심으로 인용 보류. NKE(2026-12-17): 나이키 FY27 2분기 실적이 장 마감 후 발표 예정(프리뷰 기준). 경영진이 향후 실적 부담을 경고한 상태. FDX(확인필요): 페덱스는 이번 주 일정·결과를 검색에서 확인하지 못함.</p>
-        <div class="explain-box">마이크론은 AI 서버용 HBM(고대역폭 메모리) 수요를, 오라클은 차입으로 짓는 AI 데이터센터의 수익화를, 나이키는 관세·소비 여건을 보여준다. 데이터센터 공사 지연 직후라 마이크론 가이던스가 특히 주목된다.</div>
+        <strong>금주(12/21~25) 실적 발표 예정 0건 — 어닝시즌 아님</strong>
+        <p>이번 주(12/21~12/25) 메가캡·섹터 벨웨더 실적 발표 예정 0건 (earnings_calendar.py 기준). 이번 주 어닝시즌 아님.</p>
         
-        <ul class="glossary">
-          <li><span class="term">HBM</span>: High Bandwidth Memory, AI 칩용 고대역폭 메모리</li>
-        </ul>
         
-        <div><span class="ops-note">어닝시즌 아님(임계 5건 미달). 하이라이트 일정은 forex.com 단일 프리뷰 기반이며 1차(IR) 미확인.</span></div>
-        <span class="stale-note">출처: earnings_calendar.py, forex.com 프리뷰(2차)</span>
+        
+        <span class="stale-note">출처: earnings_calendar.py</span>
       </div>
       
       <div class="watch-item">
         
-        <strong>Anthropic(ANT) 상장 후 첫 달: 11/19 공모가 $83, 시총 약 $1.5조</strong>
-        <p>Anthropic은 11월 로드쇼(8.25억 주, 희망가 $70~78) 후 공모가를 $83로 확정, 약 $1.5조 가치로 Nasdaq(ANT)에 상장했다. 조달액 $680억 이상 보도(역대 2위 규모 IPO). 이번 주 신규 공시는 확인되지 않았고, 상장 직후 기관 수급 및 락업(보호예수) 일정이 향후 수급 변수.</p>
-        <div class="explain-box">초대형 AI 기업의 상장은 지수 편입 수요와 기존 AI 종목 자금 이동을 동시에 일으킬 수 있다. 락업 해제 시점에는 물량 부담이 생길 수 있다.</div>
+        <strong>Anthropic(ANT), 12/21 나스닥 100 편입 — 상장 32일 만의 '패스트 엔트리'</strong> <span class="stale-note">(Anthropic (ANT) added to Nasdaq-100 before the open on Dec 21 under fast-entry rules)</span>
+        <p>11/19 나스닥에 공모가 $83로 상장한 Anthropic(티커 ANT)이 12/21 개장 전 나스닥 100 지수에 편입됐다. 큰 신규 상장사를 빨리 넣는 나스닥의 완화된 '패스트 엔트리' 규정을 적용했고, 연례 12월 정기변경과 함께 시행됐다(Nasdaq 발표 인용 보도, 2차). JPMorgan은 지수 추종 자금의 매수 규모를 약 127억 달러로 추정했다(Reuters 인용, 2차). ANT 주가는 12/14 $123.21에서 12/18 $155.07까지 올랐다가 편입 당일 12/21 $148.50으로 마감했다(yfinance).</p>
+        <div class="explain-box">나스닥 100은 QQQ 등 200개 넘는 상품이 따라가는 지수라, 편입되면 이 상품들이 기계적으로 주식을 사야 한다. 대신 같은 지수 안의 다른 대형 기술주 비중은 조금씩 줄어든다.</div>
         
         <ul class="glossary">
-          <li><span class="term">락업(lock-up)</span>: 상장 후 일정 기간 기존 주주의 매도를 제한하는 약정</li>
+          <li><span class="term">패스트 엔트리(fast entry)</span>: 대형 신규 상장사를 정기 심사를 기다리지 않고 지수에 빨리 넣는 규정</li><li><span class="term">패시브 자금</span>: 지수를 그대로 따라 투자하는 펀드·ETF 자금</li>
         </ul>
         
-        <div><span class="ops-note">개장 첫날 시가 $111.50은 단일 출처(fourweekmba)라 미채택. 이번 주 신규 이벤트 아님.</span></div>
-        <span class="stale-note">출처: Korea Times / TheNextWeb / Business Today (2026-11-19)</span>
-      </div>
-      
-      <div class="watch-item">
-        
-        <strong>OpenAI 대규모 추가 조달 협상 보도(밸류 $1.25조~1.4조 이상)</strong>
-        <p>OpenAI가 약 $300억 조달을 추진하며 밸류에이션 $1.4조 초과 가능성이 보도됐고, Bloomberg는 약 $110억 1차 클로징을 $1.25조 가치로 보도. 기존 공식 라운드는 3/31 $1,220억·$8,520억(post-money). 최신 12월 진행 상황은 확인되지 않음.</p>
-        <div class="explain-box">비상장 AI 대장주의 밸류에이션은 상장 AI 기업과 반도체·클라우드 종목의 투자 심리에 기준점 역할을 한다.</div>
-        
-        <ul class="glossary">
-          <li><span class="term">post-money</span>: 신규 자금 투입 후 기준 기업가치</li>
-        </ul>
-        
-        <div><span class="ops-note">보도 간 수치 상충(2월 라운드 $1,100억 등). 2차 출처이므로 주간 본문 인용 시 확인필요 표기.</span></div>
-        <span class="stale-note">출처: Analytics India Mag / Reuters·Bloomberg 인용 보도</span>
+        <div><span class="ops-note">정정: 첫 발송본의 'Anthropic·OpenAI 상장 절차 진행 중' 항목은 리서처 검색 결과가 6~10월 보도에 머문 오류였다. Anthropic은 11/19 상장을 마쳤다(watchlist 기록). 편입 시행은 Nasdaq 1차 미확인, 2차 복수 일치.</span></div>
+        <span class="stale-note">출처: Bloomberg·Finviz(Nasdaq 발표 인용)·Business Today(2차), 주가 yfinance</span>
       </div>
       
     
@@ -789,7 +733,7 @@
 <footer class="report-footer">Events &amp; News Tracking Agent · America/New_York · 완전 자동 생성</footer>
 </div>
 
-<script>window.__CHARTS__ = [{"id": "chart_credit_trend", "config": {"type": "line", "data": {"labels": ["2026-07-10", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"], "datasets": [{"label": "HY OAS", "data": [269.0, 269.0, 272.0, 271.0, 271.0, 273.0, 269.0, 269.0, 268.0, 277.0, 279.0, 281.0, 284.0, 287.0, 284.0, 285.0, 278.0, 273.0, 275.0, 271.0, 270.0, 270.0, 272.0, 271.0, 271.0, 267.0, 270.0, 275.0, 273.0, 275.0, 270.0, 269.0, 270.0, 267.0, 263.0, 260.0, 263.0, 265.0, 266.0, 265.0, 268.0, 268.0, 267.0, 271.0, 270.0, 265.0, 271.0, 276.0, 270.0, 270.0, 268.0, 266.0, 268.0, 273.0, 280.0, 293.0, 302.0, 308.0, 312.0, 324.0, 310.0, 312.0, 303.0, 309.0, 315.0, 311.0, 311.0, 316.0, 325.0, 323.0, 331.0, 329.0, 333.0, 327.0, 340.0, 338.0, 330.0, 318.0, 314.0, 326.0, 344.0, 343.0, 340.0, 332.0, 348.0, 342.0, 334.0, 330.0, 330.0, 320.0, 323.0, 334.0, 343.0, 347.0, 352.0, 376.0, 363.0, 372.0, 377.0, 377.0, 368.0, 360.0, 351.0, 348.0, 348.0, 355.0, 363.0, 360.0, 365.0, 376.0], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "IG OAS", "data": [77.0, 78.0, 79.0, 79.0, 78.0, 79.0, 78.0, 78.0, 78.0, 79.0, 80.0, 81.0, 81.0, 81.0, 80.0, 79.0, 78.0, 78.0, 78.0, 78.0, 78.0, 78.0, 79.0, 79.0, 79.0, 80.0, 81.0, 82.0, 81.0, 82.0, 81.0, 81.0, 81.0, 80.0, 79.0, 79.0, 80.0, 81.0, 81.0, 81.0, 81.0, 81.0, 81.0, 81.0, 80.0, 80.0, 80.0, 80.0, 78.0, 78.0, 77.0, 77.0, 77.0, 77.0, 79.0, 81.0, 83.0, 84.0, 84.0, 86.0, 85.0, 84.0, 83.0, 82.0, 82.0, 83.0, 83.0, 83.0, 84.0, 84.0, 85.0, 87.0, 87.0, 88.0, 89.0, 91.0, 90.0, 88.0, 86.0, 89.0, 94.0, 94.0, 93.0, 91.0, 93.0, 93.0, 91.0, 90.0, 90.0, 89.0, 89.0, 90.0, 92.0, 93.0, 94.0, 98.0, 97.0, 98.0, 99.0, 99.0, 97.0, 96.0, 95.0, 94.0, 93.0, 94.0, 96.0, 95.0, 95.0, 97.0], "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": true}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "bp"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_vix_series", "config": {"type": "line", "data": {"labels": ["2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14"], "datasets": [{"label": "VIX", "data": [14.210000038146973, 15.180000305175781, 15.670000076293945, 14.869999885559082, 16.06999969482422, 16.040000915527344, 16.34000015258789, 16.389999389648438, 15.3100004196167, 15.520000457763672, 15.010000228881836, 15.079999923706055, 15.40999984741211, 14.84000015258789, 15.210000038146973, 15.270000457763672, 16.8700008392334, 16.459999084472656, 19.989999771118164, 18.440000534057617, 17.309999465942383, 16.68000030517578, 19.030000686645508, 19.450000762939453, 18.389999389648438, 17.520000457763672, 16.90999984741211, 17.200000762939453, 19.420000076293945, 21.149999618530273, 20.829999923706055, 16.610000610351562, 28.18000030517578, 25.639999389648438, 19.920000076293945, 19.459999084472656, 17.489999771118164, 18.700000762939453, 19.299999237060547, 22.90999984741211, 25.459999084472656, 24.559999465942383, 28.440000534057617, 35.88999938964844, 26.6200008392334, 26.360000610351562, 28.290000915527344, 26.799999237060547, 23.809999465942383, 21.959999084472656, 19.260000228881836, 18.3799991607666, 18.459999084472656, 21.670000076293945, 23.260000228881836, 21.829999923706055, 20.729999542236328, 26.229999542236328, 23.25, 23.399999618530273], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": false}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": false, "text": ""}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_oil_series", "config": {"type": "line", "data": {"labels": ["2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14"], "datasets": [{"label": "WTI", "data": [95.77999877929688, 94.58999633789062, 92.16000366210938, 94.61000061035156, 92.41000366210938, 92.5999984741211, 89.37999725341797, 90.41999816894531, 92.87000274658203, 91.11000061035156, 89.43000030517578, 89.44000244140625, 88.27999877929688, 91.48999786376953, 91.8499984741211, 93.73999786376953, 94.13999938964844, 95.08999633789062, 97.97000122070312, 101.41000366210938, 103.66000366210938, 101.79000091552734, 97.1500015258789, 99.47000122070312, 103.2699966430664, 101.76000213623047, 99.9000015258789, 102.77999877929688, 102.0, 104.12000274658203, 96.45999908447266, 96.08999633789062, 88.12000274658203, 90.5199966430664, 90.83000183105469, 86.8499984741211, 86.04000091552734, 86.52999877929688, 88.73999786376953, 88.55999755859375, 85.72000122070312, 86.01000213623047, 83.26000213623047, 83.20999908447266, 83.9800033569336, 80.16999816894531, 82.05000305175781, 83.68000030517578, 83.08000183105469, 82.4000015258789, 86.41000366210938, 86.98999786376953, 84.36000061035156, 83.1500015258789, 81.58999633789062, 82.29000091552734, 82.01000213623047, 81.91000366210938, 77.19999694824219, 77.88999938964844], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "Brent", "data": [100.33999633789062, 99.25, 103.08000183105469, 106.5999984741211, 104.31999969482422, 105.27999877929688, 102.58999633789062, 103.52999877929688, 102.30999755859375, 102.25, 100.31999969482422, 100.58000183105469, 100.19999694824219, 104.27999877929688, 104.72000122070312, 106.6500015258789, 105.69000244140625, 106.05999755859375, 105.91999816894531, 109.86000061035156, 109.55000305175781, 108.79000091552734, 108.81999969482422, 113.16999816894531, 116.72000122070312, 115.80999755859375, 113.87999725341797, 115.31999969482422, 114.87999725341797, 117.63999938964844, 104.7699966430664, 103.5999984741211, 94.62000274658203, 98.29000091552734, 98.31999969482422, 92.56999969482422, 91.48999786376953, 92.76000213623047, 95.81999969482422, 95.83999633789062, 92.44000244140625, 93.13999938964844, 91.94999694824219, 91.9800033569336, 92.56999969482422, 89.37000274658203, 91.4000015258789, 94.61000061035156, 95.44000244140625, 95.66000366210938, 94.79000091552734, 95.33000183105469, 92.94000244140625, 91.62999725341797, 89.88999938964844, 90.75, 89.69999694824219, 90.18000030517578, 84.7699966430664, 85.5199966430664], "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": true}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "$/bbl"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_etf_bar", "config": {"type": "bar", "data": {"labels": ["S&P500", "Dow", "Nasdaq", "Consumer Defensive", "Cyclical Industrials (A&D + Chemicals)", "Asset-Heavy Cyclical (Energy/Materials/Airlines/Steel)", "Capital-Intensive Regulated (Utilities/Telecom/Midstream)", "Financial", "Growth/Intangible (SaaS/Internet/IT Svcs)", "REIT", "Semiconductors", "Auto Manufacturers", "Large Pharma", "Biotech"], "datasets": [{"label": "지수·섹터 ETF 주간변화(%) (W50 vs W49)", "data": [-3.164, -3.481, -2.476, -3.606, -3.688, -3.386, -2.128, -3.791, -3.456, -1.781, -3.122, -5.362, -3.055, -4.699], "backgroundColorLight": ["#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948", "#e34948"], "backgroundColorDark": ["#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767", "#e66767"]}]}, "options": {"plugins": {"legend": {"display": false}, "valueLabel": {"enabled": true}}, "scales": {"y": {"title": {"display": true, "text": "%"}}}}}}, {"id": "chart_2s10s", "config": {"type": "line", "data": {"labels": ["2026-07-10", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"], "datasets": [{"label": "10Y-2Y", "data": [0.35, 0.36, 0.4, 0.42, 0.41, 0.37, 0.39, 0.37, 0.36, 0.34, 0.36, 0.34, 0.35, 0.45, 0.45, 0.47, 0.45, 0.43, 0.45, 0.44, 0.46, 0.47, 0.48, 0.48, 0.48, 0.51, 0.53, 0.52, 0.46, 0.5, 0.5, 0.46, 0.47, 0.47, 0.47, 0.39, 0.41, 0.4, 0.4, 0.43, 0.41, 0.41, 0.4, 0.39, 0.33, 0.32, 0.33, 0.27, 0.27, 0.25, 0.2, 0.25, 0.26, 0.31, 0.36, 0.32, 0.37, 0.41, 0.46, 0.45, 0.47, 0.48, 0.51, 0.47, 0.44, 0.42, 0.37, 0.33, 0.35, 0.38, 0.33, 0.32, 0.31, 0.31, 0.32, 0.29, 0.38, 0.37, 0.38, 0.32, 0.34, 0.32, 0.38, 0.35, 0.32, 0.25, 0.24, 0.27, 0.29, 0.3, 0.27, 0.28, 0.29, 0.29, 0.28, 0.24, 0.25, 0.19, 0.22, 0.21, 0.22, 0.22, 0.22, 0.18, 0.14, 0.15], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": false}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "pp"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_rates5_real", "config": {"type": "line", "data": {"labels": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-11"], "datasets": [{"label": "미국", "data": [1.145, 1.043, 1.254, 1.226, 0.384, -0.171, -0.619, 0.099, 0.265, 0.233, 0.012, 0.203], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "유로존", "data": [null, 0.065, 0.364, 0.128, -0.534, -0.999, -1.141, -0.483, -0.682, -0.976, -1.26, null], "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": true}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "%"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_rates5_policy", "config": {"type": "line", "data": {"labels": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "datasets": [{"label": "미국", "data": [3.88, 3.72, 3.64, 3.64, 3.64, 3.64, 3.63, 3.63, 3.63, 3.63, 3.75, 3.88, 3.88], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "유로존", "data": [null, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.25, 2.25, 2.25, 2.5, 2.5, 2.5], "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "일본", "data": [0.478, 0.557, 0.728, 0.728, 0.728, 0.727, 0.727, 0.841, 0.978, 0.977, 1.043, 1.227, null], "borderColorLight": "#eda100", "borderColorDark": "#c98500", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "영국", "data": [null, 3.7257, 3.7254, 3.7267, 3.7296, 3.7299, 3.7302, 3.7318, 3.7313, 3.7308, 3.7329, 3.7348, 3.9855], "borderColorLight": "#008300", "borderColorDark": "#008300", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "한국", "data": [2.512, 2.53, 2.531, 2.541, 2.527, 2.517, 2.537, 2.537, 2.62, 2.809, 3.044, 3.029, null], "borderColorLight": "#4a3aa7", "borderColorDark": "#9085e9", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": true}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "%"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_rrg", "config": {"type": "scatter", "data": {"datasets": [{"label": "Consumer Defensive", "data": [{"x": 115.99, "y": 88.66}, {"x": 116.13, "y": 107.79}, {"x": 116.81, "y": 89.87}, {"x": 112.37, "y": 110.1}, {"x": 122.67, "y": 117.77}, {"x": 110.75, "y": 91.96}, {"x": 109.44, "y": 119.15}, {"x": 102.56, "y": 90.71}], "showLine": true, "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "backgroundColorLight": "#2a78d6", "backgroundColorDark": "#3987e5", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Cyclical Industrials (A&D + Chemicals)", "data": [{"x": 118.67, "y": 94.72}, {"x": 121.7, "y": 101.81}, {"x": 108.77, "y": 95.06}, {"x": 109.92, "y": 103.47}, {"x": 109.03, "y": 113.0}, {"x": 110.45, "y": 103.93}, {"x": 124.77, "y": 108.46}, {"x": 106.93, "y": 89.25}], "showLine": true, "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "backgroundColorLight": "#1baf7a", "backgroundColorDark": "#199e70", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Asset-Heavy Cyclical (Energy/Materials/Airlines/Steel)", "data": [{"x": 121.3, "y": 101.59}, {"x": 123.54, "y": 107.23}, {"x": 109.43, "y": 95.8}, {"x": 101.02, "y": 102.44}, {"x": 108.45, "y": 123.2}, {"x": 105.06, "y": 105.47}, {"x": 126.05, "y": 123.69}, {"x": 111.03, "y": 96.96}], "showLine": true, "borderColorLight": "#eda100", "borderColorDark": "#c98500", "backgroundColorLight": "#eda100", "backgroundColorDark": "#c98500", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Capital-Intensive Regulated (Utilities/Telecom/Midstream)", "data": [{"x": 119.1, "y": 98.45}, {"x": 121.51, "y": 118.77}, {"x": 119.85, "y": 95.44}, {"x": 115.44, "y": 107.11}, {"x": 125.2, "y": 106.0}, {"x": 110.07, "y": 95.16}, {"x": 114.31, "y": 111.85}, {"x": 111.68, "y": 83.07}], "showLine": true, "borderColorLight": "#008300", "borderColorDark": "#008300", "backgroundColorLight": "#008300", "backgroundColorDark": "#008300", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Financial", "data": [{"x": 118.13, "y": 81.72}, {"x": 117.81, "y": 101.29}, {"x": 117.51, "y": 88.79}, {"x": 111.85, "y": 107.08}, {"x": 113.39, "y": 115.68}, {"x": 109.65, "y": 94.29}, {"x": 97.96, "y": 123.77}, {"x": 88.39, "y": 85.84}], "showLine": true, "borderColorLight": "#4a3aa7", "borderColorDark": "#9085e9", "backgroundColorLight": "#4a3aa7", "backgroundColorDark": "#9085e9", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Growth/Intangible (SaaS/Internet/IT Svcs)", "data": [{"x": 99.17, "y": 113.64}, {"x": 81.69, "y": 88.2}, {"x": 81.3, "y": 106.57}, {"x": 88.73, "y": 96.26}, {"x": 87.39, "y": 89.85}, {"x": 92.79, "y": 111.67}, {"x": 111.48, "y": 77.99}, {"x": 106.87, "y": 98.11}], "showLine": true, "borderColorLight": "#e34948", "borderColorDark": "#e66767", "backgroundColorLight": "#e34948", "backgroundColorDark": "#e66767", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "REIT", "data": [{"x": 120.68, "y": 96.15}, {"x": 120.54, "y": 106.32}, {"x": 119.4, "y": 88.51}, {"x": 108.26, "y": 101.2}, {"x": 117.15, "y": 115.51}, {"x": 110.61, "y": 90.81}, {"x": 114.69, "y": 128.77}, {"x": 116.11, "y": 98.98}], "showLine": true, "borderColorLight": "#e87ba4", "borderColorDark": "#d55181", "backgroundColorLight": "#e87ba4", "backgroundColorDark": "#d55181", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Semiconductors", "data": [{"x": 84.9, "y": 114.65}, {"x": 87.87, "y": 84.89}, {"x": 80.6, "y": 116.59}, {"x": 89.35, "y": 90.83}, {"x": 80.45, "y": 83.71}, {"x": 89.44, "y": 107.4}, {"x": 91.06, "y": 79.43}, {"x": 97.09, "y": 112.28}], "showLine": true, "borderColorLight": "#eb6834", "borderColorDark": "#d95926", "backgroundColorLight": "#eb6834", "backgroundColorDark": "#d95926", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Auto Manufacturers", "data": [{"x": 98.49, "y": 84.11}, {"x": 129.69, "y": 97.24}, {"x": 117.51, "y": 90.18}, {"x": 106.1, "y": 100.31}, {"x": 107.83, "y": 100.34}, {"x": 121.87, "y": 97.39}, {"x": 116.2, "y": 129.98}, {"x": 103.66, "y": 109.31}], "showLine": true, "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "backgroundColorLight": "#2a78d6", "backgroundColorDark": "#3987e5", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Large Pharma", "data": [{"x": 114.56, "y": 90.33}, {"x": 121.09, "y": 108.22}, {"x": 116.65, "y": 94.14}, {"x": 112.89, "y": 107.63}, {"x": 114.75, "y": 123.02}, {"x": 110.52, "y": 87.99}, {"x": 118.76, "y": 125.66}, {"x": 110.65, "y": 96.93}], "showLine": true, "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "backgroundColorLight": "#1baf7a", "backgroundColorDark": "#199e70", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Biotech", "data": [{"x": 103.17, "y": 96.01}, {"x": 121.58, "y": 98.23}, {"x": 114.64, "y": 105.82}, {"x": 96.78, "y": 95.9}, {"x": 105.02, "y": 111.83}, {"x": 119.18, "y": 92.39}, {"x": 118.56, "y": 101.86}, {"x": 108.53, "y": 96.83}], "showLine": true, "borderColorLight": "#eda100", "borderColorDark": "#c98500", "backgroundColorLight": "#eda100", "backgroundColorDark": "#c98500", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}]}, "options": {"plugins": {"legend": {"display": false}, "quadrant": {"enabled": true}}, "scales": {"x": {"title": {"display": true, "text": "RS-Ratio (상대강도)"}}, "y": {"title": {"display": true, "text": "RS-Momentum (모멘텀)"}}}}}}];</script>
+<script>window.__CHARTS__ = [{"id": "chart_credit_trend", "config": {"type": "line", "data": {"labels": ["2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"], "datasets": [{"label": "HY OAS", "data": [269.0, 269.0, 268.0, 277.0, 279.0, 281.0, 284.0, 287.0, 284.0, 285.0, 278.0, 273.0, 275.0, 271.0, 270.0, 270.0, 272.0, 271.0, 271.0, 267.0, 270.0, 275.0, 273.0, 275.0, 270.0, 269.0, 270.0, 267.0, 263.0, 260.0, 263.0, 265.0, 266.0, 265.0, 268.0, 268.0, 267.0, 271.0, 270.0, 265.0, 271.0, 276.0, 270.0, 270.0, 268.0, 266.0, 268.0, 273.0, 280.0, 293.0, 302.0, 308.0, 312.0, 324.0, 310.0, 312.0, 303.0, 309.0, 315.0, 311.0, 311.0, 316.0, 325.0, 323.0, 331.0, 329.0, 333.0, 327.0, 340.0, 338.0, 330.0, 318.0, 314.0, 326.0, 344.0, 343.0, 340.0, 332.0, 348.0, 342.0, 334.0, 330.0, 330.0, 320.0, 323.0, 334.0, 343.0, 347.0, 352.0, 376.0, 363.0, 372.0, 377.0, 377.0, 368.0, 360.0, 351.0, 348.0, 348.0, 355.0, 363.0, 360.0, 365.0, 376.0, 380.0, 385.0, 391.0, 389.0, 371.0, 365.0], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "IG OAS", "data": [78.0, 78.0, 78.0, 79.0, 80.0, 81.0, 81.0, 81.0, 80.0, 79.0, 78.0, 78.0, 78.0, 78.0, 78.0, 78.0, 79.0, 79.0, 79.0, 80.0, 81.0, 82.0, 81.0, 82.0, 81.0, 81.0, 81.0, 80.0, 79.0, 79.0, 80.0, 81.0, 81.0, 81.0, 81.0, 81.0, 81.0, 81.0, 80.0, 80.0, 80.0, 80.0, 78.0, 78.0, 77.0, 77.0, 77.0, 77.0, 79.0, 81.0, 83.0, 84.0, 84.0, 86.0, 85.0, 84.0, 83.0, 82.0, 82.0, 83.0, 83.0, 83.0, 84.0, 84.0, 85.0, 87.0, 87.0, 88.0, 89.0, 91.0, 90.0, 88.0, 86.0, 89.0, 94.0, 94.0, 93.0, 91.0, 93.0, 93.0, 91.0, 90.0, 90.0, 89.0, 89.0, 90.0, 92.0, 93.0, 94.0, 98.0, 97.0, 98.0, 99.0, 99.0, 97.0, 96.0, 95.0, 94.0, 93.0, 94.0, 96.0, 95.0, 95.0, 97.0, 99.0, 101.0, 103.0, 103.0, 99.0, 97.0], "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": true}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "bp"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_vix_series", "config": {"type": "line", "data": {"labels": ["2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"], "datasets": [{"label": "VIX", "data": [16.34000015258789, 16.389999389648438, 15.3100004196167, 15.520000457763672, 15.010000228881836, 15.079999923706055, 15.40999984741211, 14.84000015258789, 15.210000038146973, 15.270000457763672, 16.8700008392334, 16.459999084472656, 19.989999771118164, 18.440000534057617, 17.309999465942383, 16.68000030517578, 19.030000686645508, 19.450000762939453, 18.389999389648438, 17.520000457763672, 16.90999984741211, 17.200000762939453, 19.420000076293945, 21.149999618530273, 20.829999923706055, 16.610000610351562, 28.18000030517578, 25.639999389648438, 19.920000076293945, 19.459999084472656, 17.489999771118164, 18.700000762939453, 19.299999237060547, 22.90999984741211, 25.459999084472656, 24.559999465942383, 28.440000534057617, 35.88999938964844, 26.6200008392334, 26.360000610351562, 28.290000915527344, 26.799999237060547, 23.809999465942383, 21.959999084472656, 19.260000228881836, 18.3799991607666, 18.459999084472656, 21.670000076293945, 23.260000228881836, 21.829999923706055, 20.729999542236328, 26.229999542236328, 23.25, 24.610000610351562, 25.399999618530273, 23.770000457763672, 20.3799991607666, 17.389999389648438, 17.0, 17.709999084472656], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": false}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": false, "text": ""}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_oil_series", "config": {"type": "line", "data": {"labels": ["2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"], "datasets": [{"label": "WTI", "data": [89.37999725341797, 90.41999816894531, 92.87000274658203, 91.11000061035156, 89.43000030517578, 89.44000244140625, 88.27999877929688, 91.48999786376953, 91.8499984741211, 93.73999786376953, 94.13999938964844, 95.08999633789062, 97.97000122070312, 101.41000366210938, 103.66000366210938, 101.79000091552734, 97.1500015258789, 99.47000122070312, 103.2699966430664, 101.76000213623047, 99.9000015258789, 102.77999877929688, 102.0, 104.12000274658203, 96.45999908447266, 96.08999633789062, 88.12000274658203, 90.5199966430664, 90.83000183105469, 86.8499984741211, 86.04000091552734, 86.52999877929688, 88.73999786376953, 88.55999755859375, 85.72000122070312, 86.01000213623047, 83.26000213623047, 83.20999908447266, 83.9800033569336, 80.16999816894531, 82.05000305175781, 83.68000030517578, 83.08000183105469, 82.4000015258789, 86.41000366210938, 86.98999786376953, 84.36000061035156, 83.1500015258789, 81.58999633789062, 82.29000091552734, 82.01000213623047, 81.91000366210938, 77.19999694824219, 77.5199966430664, 76.08000183105469, 78.33999633789062, 81.51000213623047, 81.25, 81.94000244140625, 84.58000183105469], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "Brent", "data": [102.58999633789062, 103.52999877929688, 102.30999755859375, 102.25, 100.31999969482422, 100.58000183105469, 100.19999694824219, 104.27999877929688, 104.72000122070312, 106.6500015258789, 105.69000244140625, 106.05999755859375, 105.91999816894531, 109.86000061035156, 109.55000305175781, 108.79000091552734, 108.81999969482422, 113.16999816894531, 116.72000122070312, 115.80999755859375, 113.87999725341797, 115.31999969482422, 114.87999725341797, 117.63999938964844, 104.7699966430664, 103.5999984741211, 94.62000274658203, 98.29000091552734, 98.31999969482422, 92.56999969482422, 91.48999786376953, 92.76000213623047, 95.81999969482422, 95.83999633789062, 92.44000244140625, 93.13999938964844, 91.94999694824219, 91.9800033569336, 92.56999969482422, 89.37000274658203, 91.4000015258789, 94.61000061035156, 95.44000244140625, 95.66000366210938, 94.79000091552734, 95.33000183105469, 92.94000244140625, 91.62999725341797, 89.88999938964844, 90.75, 89.69999694824219, 90.18000030517578, 84.7699966430664, 84.77999877929688, 83.16999816894531, 86.18000030517578, 89.66000366210938, 90.0199966430664, 90.61000061035156, 91.4800033569336], "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": true}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "$/bbl"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_etf_bar", "config": {"type": "bar", "data": {"labels": ["S&P500", "Dow", "Nasdaq", "Consumer Defensive", "Cyclical Industrials (A&D + Chemicals)", "Asset-Heavy Cyclical (Energy/Materials/Airlines/Steel)", "Capital-Intensive Regulated (Utilities/Telecom/Midstream)", "Financial", "Growth/Intangible (SaaS/Internet/IT Svcs)", "REIT", "Semiconductors", "Auto Manufacturers", "Large Pharma", "Biotech"], "datasets": [{"label": "지수·섹터 ETF 주간변화(%) (W51 vs W50)", "data": [5.22, 2.681, 7.33, -1.021, 2.094, 2.217, 3.643, 2.803, 9.47, 1.901, 12.602, 7.355, -1.935, 1.538], "backgroundColorLight": ["#2a78d6", "#2a78d6", "#2a78d6", "#e34948", "#2a78d6", "#2a78d6", "#2a78d6", "#2a78d6", "#2a78d6", "#2a78d6", "#2a78d6", "#2a78d6", "#e34948", "#2a78d6"], "backgroundColorDark": ["#3987e5", "#3987e5", "#3987e5", "#e66767", "#3987e5", "#3987e5", "#3987e5", "#3987e5", "#3987e5", "#3987e5", "#3987e5", "#3987e5", "#e66767", "#3987e5"]}]}, "options": {"plugins": {"legend": {"display": false}, "valueLabel": {"enabled": true}}, "scales": {"y": {"title": {"display": true, "text": "%"}}}}}}, {"id": "chart_2s10s", "config": {"type": "line", "data": {"labels": ["2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"], "datasets": [{"label": "10Y-2Y", "data": [0.39, 0.37, 0.36, 0.34, 0.36, 0.34, 0.35, 0.45, 0.45, 0.47, 0.45, 0.43, 0.45, 0.44, 0.46, 0.47, 0.48, 0.48, 0.48, 0.51, 0.53, 0.52, 0.46, 0.5, 0.5, 0.46, 0.47, 0.47, 0.47, 0.39, 0.41, 0.4, 0.4, 0.43, 0.41, 0.41, 0.4, 0.39, 0.33, 0.32, 0.33, 0.27, 0.27, 0.25, 0.2, 0.25, 0.26, 0.31, 0.36, 0.32, 0.37, 0.41, 0.46, 0.45, 0.47, 0.48, 0.51, 0.47, 0.44, 0.42, 0.37, 0.33, 0.35, 0.38, 0.33, 0.32, 0.31, 0.31, 0.32, 0.29, 0.38, 0.37, 0.38, 0.32, 0.34, 0.32, 0.38, 0.35, 0.32, 0.25, 0.24, 0.27, 0.29, 0.3, 0.27, 0.28, 0.29, 0.29, 0.28, 0.24, 0.25, 0.19, 0.22, 0.21, 0.22, 0.22, 0.22, 0.18, 0.14, 0.15, 0.14, 0.14, 0.17, 0.19, 0.18, 0.17], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": false}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "pp"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_rates5_real", "config": {"type": "line", "data": {"labels": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-11"], "datasets": [{"label": "미국", "data": [1.145, 1.043, 1.254, 1.226, 0.384, -0.171, -0.619, 0.099, 0.265, 0.233, 0.012, 0.203], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "유로존", "data": [null, 0.065, 0.364, 0.128, -0.534, -0.999, -1.141, -0.483, -0.682, -0.976, -1.26, -1.134], "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": true}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "%"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_rates5_policy", "config": {"type": "line", "data": {"labels": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "datasets": [{"label": "미국", "data": [3.88, 3.72, 3.64, 3.64, 3.64, 3.64, 3.63, 3.63, 3.63, 3.63, 3.75, 3.88, 3.88], "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "유로존", "data": [null, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.25, 2.25, 2.25, 2.5, 2.5, 2.5], "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "일본", "data": [0.478, 0.557, 0.728, 0.728, 0.728, 0.727, 0.727, 0.841, 0.978, 0.977, 1.043, 1.227, 1.228], "borderColorLight": "#eda100", "borderColorDark": "#c98500", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "영국", "data": [null, 3.7257, 3.7254, 3.7267, 3.7296, 3.7299, 3.7302, 3.7318, 3.7313, 3.7308, 3.7329, 3.7348, 3.9855], "borderColorLight": "#008300", "borderColorDark": "#008300", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}, {"label": "한국", "data": [2.512, 2.53, 2.531, 2.541, 2.527, 2.517, 2.537, 2.537, 2.62, 2.809, 3.044, 3.029, 3.094], "borderColorLight": "#4a3aa7", "borderColorDark": "#9085e9", "borderWidth": 2, "pointRadius": 0, "tension": 0.15, "fill": false}]}, "options": {"plugins": {"legend": {"display": true}, "tooltip": {"mode": "index", "intersect": false}}, "scales": {"y": {"title": {"display": true, "text": "%"}}}, "interaction": {"mode": "index", "intersect": false}}}}, {"id": "chart_rrg", "config": {"type": "scatter", "data": {"datasets": [{"label": "Consumer Defensive", "data": [{"x": 116.81, "y": 89.87}, {"x": 112.37, "y": 110.1}, {"x": 122.67, "y": 117.77}, {"x": 110.75, "y": 91.96}, {"x": 109.44, "y": 119.15}, {"x": 102.56, "y": 90.71}, {"x": 82.38, "y": 103.91}, {"x": 76.61, "y": 94.81}], "showLine": true, "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "backgroundColorLight": "#2a78d6", "backgroundColorDark": "#3987e5", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Cyclical Industrials (A&D + Chemicals)", "data": [{"x": 108.59, "y": 94.95}, {"x": 109.9, "y": 103.62}, {"x": 108.76, "y": 113.1}, {"x": 109.7, "y": 103.72}, {"x": 124.36, "y": 109.25}, {"x": 105.31, "y": 88.49}, {"x": 80.13, "y": 105.96}, {"x": 87.57, "y": 109.7}], "showLine": true, "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "backgroundColorLight": "#1baf7a", "backgroundColorDark": "#199e70", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Asset-Heavy Cyclical (Energy/Materials/Airlines/Steel)", "data": [{"x": 108.86, "y": 95.89}, {"x": 100.75, "y": 102.88}, {"x": 108.48, "y": 123.57}, {"x": 104.71, "y": 105.23}, {"x": 126.15, "y": 123.36}, {"x": 110.34, "y": 96.19}, {"x": 78.63, "y": 105.79}, {"x": 83.97, "y": 106.33}], "showLine": true, "borderColorLight": "#eda100", "borderColorDark": "#c98500", "backgroundColorLight": "#eda100", "backgroundColorDark": "#c98500", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Capital-Intensive Regulated (Utilities/Telecom/Midstream)", "data": [{"x": 119.75, "y": 95.47}, {"x": 115.4, "y": 107.14}, {"x": 125.27, "y": 106.03}, {"x": 110.02, "y": 95.14}, {"x": 114.29, "y": 111.82}, {"x": 111.61, "y": 83.03}, {"x": 98.1, "y": 95.34}, {"x": 101.95, "y": 107.62}], "showLine": true, "borderColorLight": "#008300", "borderColorDark": "#008300", "backgroundColorLight": "#008300", "backgroundColorDark": "#008300", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Financial", "data": [{"x": 117.51, "y": 88.79}, {"x": 111.85, "y": 107.08}, {"x": 113.39, "y": 115.68}, {"x": 109.65, "y": 94.29}, {"x": 97.96, "y": 123.77}, {"x": 88.39, "y": 85.84}, {"x": 78.53, "y": 105.18}, {"x": 80.13, "y": 104.66}], "showLine": true, "borderColorLight": "#4a3aa7", "borderColorDark": "#9085e9", "backgroundColorLight": "#4a3aa7", "backgroundColorDark": "#9085e9", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Growth/Intangible (SaaS/Internet/IT Svcs)", "data": [{"x": 81.3, "y": 106.56}, {"x": 88.73, "y": 96.27}, {"x": 87.39, "y": 89.87}, {"x": 92.79, "y": 111.68}, {"x": 111.51, "y": 78.0}, {"x": 106.88, "y": 98.09}, {"x": 122.59, "y": 99.87}, {"x": 118.47, "y": 92.37}], "showLine": true, "borderColorLight": "#e34948", "borderColorDark": "#e66767", "backgroundColorLight": "#e34948", "backgroundColorDark": "#e66767", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "REIT", "data": [{"x": 119.4, "y": 88.51}, {"x": 108.26, "y": 101.2}, {"x": 117.15, "y": 115.51}, {"x": 110.61, "y": 90.81}, {"x": 114.69, "y": 128.77}, {"x": 116.11, "y": 98.98}, {"x": 98.09, "y": 91.67}, {"x": 96.41, "y": 99.13}], "showLine": true, "borderColorLight": "#e87ba4", "borderColorDark": "#d55181", "backgroundColorLight": "#e87ba4", "backgroundColorDark": "#d55181", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Semiconductors", "data": [{"x": 80.6, "y": 116.59}, {"x": 89.35, "y": 90.83}, {"x": 80.45, "y": 83.71}, {"x": 89.44, "y": 107.4}, {"x": 91.06, "y": 79.43}, {"x": 97.09, "y": 112.28}, {"x": 117.16, "y": 92.43}, {"x": 112.01, "y": 91.65}], "showLine": true, "borderColorLight": "#eb6834", "borderColorDark": "#d95926", "backgroundColorLight": "#eb6834", "backgroundColorDark": "#d95926", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Auto Manufacturers", "data": [{"x": 117.5, "y": 90.19}, {"x": 105.94, "y": 100.36}, {"x": 107.71, "y": 100.56}, {"x": 121.72, "y": 97.19}, {"x": 115.89, "y": 130.02}, {"x": 104.03, "y": 109.26}, {"x": 96.35, "y": 107.53}, {"x": 119.31, "y": 121.27}], "showLine": true, "borderColorLight": "#2a78d6", "borderColorDark": "#3987e5", "backgroundColorLight": "#2a78d6", "backgroundColorDark": "#3987e5", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Large Pharma", "data": [{"x": 116.65, "y": 94.14}, {"x": 112.89, "y": 107.63}, {"x": 114.75, "y": 123.02}, {"x": 110.52, "y": 87.99}, {"x": 118.76, "y": 125.66}, {"x": 110.65, "y": 96.93}, {"x": 76.82, "y": 94.59}, {"x": 79.27, "y": 104.88}], "showLine": true, "borderColorLight": "#1baf7a", "borderColorDark": "#199e70", "backgroundColorLight": "#1baf7a", "backgroundColorDark": "#199e70", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}, {"label": "Biotech", "data": [{"x": 114.64, "y": 105.81}, {"x": 96.79, "y": 95.9}, {"x": 105.03, "y": 111.85}, {"x": 119.18, "y": 92.38}, {"x": 118.57, "y": 101.87}, {"x": 108.53, "y": 96.83}, {"x": 95.81, "y": 87.26}, {"x": 90.75, "y": 94.21}], "showLine": true, "borderColorLight": "#eda100", "borderColorDark": "#c98500", "backgroundColorLight": "#eda100", "backgroundColorDark": "#c98500", "pointRadius": [3, 3, 3, 3, 3, 3, 3, 6], "borderWidth": 2}]}, "options": {"plugins": {"legend": {"display": false}, "quadrant": {"enabled": true}}, "scales": {"x": {"title": {"display": true, "text": "RS-Ratio (상대강도)"}}, "y": {"title": {"display": true, "text": "RS-Momentum (모멘텀)"}}}}}}];</script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 <script>
 (function () {
